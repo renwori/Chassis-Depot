@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="UnityEngine.UIElements UnityEngine.UIElementsSchema.iso" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/UINavigation.uss" />
+    <ui:VisualElement name="navigation-container" class="navigation-container">
+        <ui:Button name="home-button" text="Home" class="nav-button"/>
+        <ui:Button name="delivery-button" text="Delivery" class="nav-button"/>
+        <ui:Button name="settings-button" text="Settings" class="nav-button"/>
+    </ui:VisualElement>
+</ui:UXML>

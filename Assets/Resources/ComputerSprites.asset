@@ -1,0 +1,1351 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f234bebc3a7a74b40b9777baa208a91f, type: 3}
+  m_Name: ComputerSprites
+  m_EditorClassIdentifier: Assembly-CSharp::PostOffice.Game.ComputerSprites
+  entries:
+  - id: Base/buyer/background
+    sprite: {fileID: 21300000, guid: 1b272dca6dc00ea4c8862c7e68dc1e1f, type: 3}
+  - id: Base/buyer/chrome
+    sprite: {fileID: 21300000, guid: 7135ce69b054fdb48b8fcfb231d2c644, type: 3}
+  - id: Base/buyer/close
+    sprite: {fileID: 21300000, guid: 42ac9d64682902d4187ed4183c68bd3b, type: 3}
+  - id: Base/buyer/close_disabled
+    sprite: {fileID: 21300000, guid: a5d0211669e7127438446d8b682d247f, type: 3}
+  - id: Base/buyer/close_hover
+    sprite: {fileID: 21300000, guid: 03c97fe061512f2478bbcab10a74edc7, type: 3}
+  - id: Base/buyer/close_pressed
+    sprite: {fileID: 21300000, guid: 3cb03dfe9d9b1484f8c6c68a691af5c2, type: 3}
+  - id: Base/buyer/code_slots
+    sprite: {fileID: 21300000, guid: eed34e736e7d00a43b4055cc6351c349, type: 3}
+  - id: Base/buyer/display_frame
+    sprite: {fileID: 21300000, guid: 9eca6ad5fea4a604ca340245c43687d7, type: 3}
+  - id: Base/buyer/empty_result
+    sprite: {fileID: 21300000, guid: 9d41548d58425d94fbaba8220ee57796, type: 3}
+  - id: Base/buyer/erase
+    sprite: {fileID: 21300000, guid: 21e72d3ebc7afcd478a3e73498d56123, type: 3}
+  - id: Base/buyer/erase_disabled
+    sprite: {fileID: 21300000, guid: 3deabbbb4450762499eac0a10ec32951, type: 3}
+  - id: Base/buyer/erase_hover
+    sprite: {fileID: 21300000, guid: 42f9e9969691d0047a894ae21f02a7bf, type: 3}
+  - id: Base/buyer/erase_pressed
+    sprite: {fileID: 21300000, guid: 4e12ce91772421f4fb3c8ce4cba585fa, type: 3}
+  - id: Base/buyer/key_0
+    sprite: {fileID: 21300000, guid: 4fe62d970eb697d428f43d7fa0e41449, type: 3}
+  - id: Base/buyer/key_0_disabled
+    sprite: {fileID: 21300000, guid: a4f3fbbf8b3beb846804123436b07d75, type: 3}
+  - id: Base/buyer/key_0_hover
+    sprite: {fileID: 21300000, guid: b72977bdb54eca04392be6c2563f4e7d, type: 3}
+  - id: Base/buyer/key_0_pressed
+    sprite: {fileID: 21300000, guid: e38aca6cf7cab794ab656d44ff70bb57, type: 3}
+  - id: Base/buyer/key_1
+    sprite: {fileID: 21300000, guid: 6f1827e9fd0ea0c499e540590aa93ebd, type: 3}
+  - id: Base/buyer/key_1_disabled
+    sprite: {fileID: 21300000, guid: 9daf93b3293facc408b7a25c159af90f, type: 3}
+  - id: Base/buyer/key_1_hover
+    sprite: {fileID: 21300000, guid: 47fe2101baa804a438a89c7d087fbced, type: 3}
+  - id: Base/buyer/key_1_pressed
+    sprite: {fileID: 21300000, guid: 1a533d1eea8aa4042af7a41da9726ea8, type: 3}
+  - id: Base/buyer/key_2
+    sprite: {fileID: 21300000, guid: 16c00755afd4c6c41ad1b95266c068e4, type: 3}
+  - id: Base/buyer/key_2_disabled
+    sprite: {fileID: 21300000, guid: 7a1697a451d483e4e8baf1fa49e86c44, type: 3}
+  - id: Base/buyer/key_2_hover
+    sprite: {fileID: 21300000, guid: 6d1393ae427091640a30d887b6dab864, type: 3}
+  - id: Base/buyer/key_2_pressed
+    sprite: {fileID: 21300000, guid: 8f9f117c4138ac24aabaf862750f2d3c, type: 3}
+  - id: Base/buyer/key_3
+    sprite: {fileID: 21300000, guid: 7661a4eb9310ca54b8c45456d9fdf59b, type: 3}
+  - id: Base/buyer/key_3_disabled
+    sprite: {fileID: 21300000, guid: baca0d34cabc68b4e869d9da89baf063, type: 3}
+  - id: Base/buyer/key_3_hover
+    sprite: {fileID: 21300000, guid: 5538e22290baab141bfb940880ab2b40, type: 3}
+  - id: Base/buyer/key_3_pressed
+    sprite: {fileID: 21300000, guid: ac6b5d00064cdfb47936d430d373c780, type: 3}
+  - id: Base/buyer/key_4
+    sprite: {fileID: 21300000, guid: 565acd6ea0085d047b74456d338d063f, type: 3}
+  - id: Base/buyer/key_4_disabled
+    sprite: {fileID: 21300000, guid: db219c2075ba4fe459cede34db551274, type: 3}
+  - id: Base/buyer/key_4_hover
+    sprite: {fileID: 21300000, guid: ac52c932b19e8e449bfc88d187f63284, type: 3}
+  - id: Base/buyer/key_4_pressed
+    sprite: {fileID: 21300000, guid: ed22609b6b13b0b47a7f95bbafe36755, type: 3}
+  - id: Base/buyer/key_5
+    sprite: {fileID: 21300000, guid: 148dccf7afcbbdd4a8fd7beaa33b2559, type: 3}
+  - id: Base/buyer/key_5_disabled
+    sprite: {fileID: 21300000, guid: fb8e51255d30ea54083ebeb9c984bf87, type: 3}
+  - id: Base/buyer/key_5_hover
+    sprite: {fileID: 21300000, guid: 00fc129181ed38d42b5f2a181fb5db20, type: 3}
+  - id: Base/buyer/key_5_pressed
+    sprite: {fileID: 21300000, guid: c867d45541cc3964a9042de50d450793, type: 3}
+  - id: Base/buyer/key_6
+    sprite: {fileID: 21300000, guid: fcfae6fa3157ee64693df8a592de810e, type: 3}
+  - id: Base/buyer/key_6_disabled
+    sprite: {fileID: 21300000, guid: 36391a4ca48e49d46a854bf414dac37a, type: 3}
+  - id: Base/buyer/key_6_hover
+    sprite: {fileID: 21300000, guid: 2fed784fb209e844b8261a59e87434f3, type: 3}
+  - id: Base/buyer/key_6_pressed
+    sprite: {fileID: 21300000, guid: d025aa446f968cb418730bcb2416cfe1, type: 3}
+  - id: Base/buyer/key_7
+    sprite: {fileID: 21300000, guid: 78950b50e64d0e6438e6fefaad655589, type: 3}
+  - id: Base/buyer/key_7_disabled
+    sprite: {fileID: 21300000, guid: 2decc6a63b3d74d44ae808fb09cd39cd, type: 3}
+  - id: Base/buyer/key_7_hover
+    sprite: {fileID: 21300000, guid: a5d5f6a89744fb94d8a0c39c7d8fb2c3, type: 3}
+  - id: Base/buyer/key_7_pressed
+    sprite: {fileID: 21300000, guid: 6f07a920767ae04438be2fcaaa7aaef4, type: 3}
+  - id: Base/buyer/key_8
+    sprite: {fileID: 21300000, guid: 579acab5cb3e0614e8fddb9eb71d2904, type: 3}
+  - id: Base/buyer/key_8_disabled
+    sprite: {fileID: 21300000, guid: 2b31fadba80b2ad4fba151edde6bd8d5, type: 3}
+  - id: Base/buyer/key_8_hover
+    sprite: {fileID: 21300000, guid: fb1485c3d8a9f2e41a50fa1fc52af400, type: 3}
+  - id: Base/buyer/key_8_pressed
+    sprite: {fileID: 21300000, guid: d670eb73c5f3dac4d8c2e36f70b4b564, type: 3}
+  - id: Base/buyer/key_9
+    sprite: {fileID: 21300000, guid: 7c46a6825ef8c0047b6a337e4fd2125c, type: 3}
+  - id: Base/buyer/key_9_disabled
+    sprite: {fileID: 21300000, guid: 2e90cf5ae28154e47b01e5b6f5fb89ba, type: 3}
+  - id: Base/buyer/key_9_hover
+    sprite: {fileID: 21300000, guid: 8454d1b7cc6fc5c4694437dbc5aa9e2d, type: 3}
+  - id: Base/buyer/key_9_pressed
+    sprite: {fileID: 21300000, guid: 408dc2d5a0957f440a205127e8fca149, type: 3}
+  - id: Base/buyer/key_A
+    sprite: {fileID: 21300000, guid: e745b6060eb09194d88eadf24ba1b18a, type: 3}
+  - id: Base/buyer/key_A_disabled
+    sprite: {fileID: 21300000, guid: a7f27d2263f6f554bac8ce9b1bdc81ca, type: 3}
+  - id: Base/buyer/key_A_hover
+    sprite: {fileID: 21300000, guid: 27b197172436c4e41a97f61dcfb1df52, type: 3}
+  - id: Base/buyer/key_A_pressed
+    sprite: {fileID: 21300000, guid: 19ce5a6fe870c0649974a790ff3cd664, type: 3}
+  - id: Base/buyer/key_B
+    sprite: {fileID: 21300000, guid: ec8419d6f3eff8447bb313c2582fc647, type: 3}
+  - id: Base/buyer/key_B_disabled
+    sprite: {fileID: 21300000, guid: e08bc219214a7b64ca6654bdd8779932, type: 3}
+  - id: Base/buyer/key_B_hover
+    sprite: {fileID: 21300000, guid: bf209741c5a504d4398ea86c5e03b0a5, type: 3}
+  - id: Base/buyer/key_B_pressed
+    sprite: {fileID: 21300000, guid: 44472df30d778c14fa6647a40fad3ca9, type: 3}
+  - id: Base/buyer/key_C
+    sprite: {fileID: 21300000, guid: d7e7158bdf2a1204581df72712824b3e, type: 3}
+  - id: Base/buyer/key_C_disabled
+    sprite: {fileID: 21300000, guid: 8f7f08cb5236e464eb97d0d7179cc278, type: 3}
+  - id: Base/buyer/key_C_hover
+    sprite: {fileID: 21300000, guid: 7caebde8d13d6d14ba9a1440f0cee738, type: 3}
+  - id: Base/buyer/key_C_pressed
+    sprite: {fileID: 21300000, guid: 2c9a2e35fd0e2b5449c702404107852b, type: 3}
+  - id: Base/buyer/key_D
+    sprite: {fileID: 21300000, guid: b8c0a91a5416a0d47b5ebacc24fd7d9e, type: 3}
+  - id: Base/buyer/key_D_disabled
+    sprite: {fileID: 21300000, guid: 9d0931018edcd984fbc25fdba9e20c75, type: 3}
+  - id: Base/buyer/key_D_hover
+    sprite: {fileID: 21300000, guid: 25e80280b97ff134ab0914996f2286e2, type: 3}
+  - id: Base/buyer/key_D_pressed
+    sprite: {fileID: 21300000, guid: d677e714645da5b4da15b7cc6765e357, type: 3}
+  - id: Base/buyer/key_E
+    sprite: {fileID: 21300000, guid: 65315cfb697a3e34289dd1fafe1d6d42, type: 3}
+  - id: Base/buyer/key_E_disabled
+    sprite: {fileID: 21300000, guid: 59c04e92cbb03df4ca03bceaa0f37b97, type: 3}
+  - id: Base/buyer/key_E_hover
+    sprite: {fileID: 21300000, guid: e384ef4e7ec10f341b5d52567b5b24d4, type: 3}
+  - id: Base/buyer/key_E_pressed
+    sprite: {fileID: 21300000, guid: db2326a4e7a67654d8d49804f022b411, type: 3}
+  - id: Base/buyer/key_F
+    sprite: {fileID: 21300000, guid: 37151cfb119914b428aa3bd825c819b6, type: 3}
+  - id: Base/buyer/key_F_disabled
+    sprite: {fileID: 21300000, guid: 988b07994089ca841ba2f8ff1b3c7827, type: 3}
+  - id: Base/buyer/key_F_hover
+    sprite: {fileID: 21300000, guid: 94064d3cd60c7bd44abd24ffb7a00999, type: 3}
+  - id: Base/buyer/key_F_pressed
+    sprite: {fileID: 21300000, guid: eb5eb23b08101b84fb0fd86d20c97288, type: 3}
+  - id: Base/buyer/key_G
+    sprite: {fileID: 21300000, guid: aa4e841604e95974c82f1df9b80d07d7, type: 3}
+  - id: Base/buyer/key_G_disabled
+    sprite: {fileID: 21300000, guid: e43330e31e0cf6f48b4291faa0e14d5a, type: 3}
+  - id: Base/buyer/key_G_hover
+    sprite: {fileID: 21300000, guid: c28a3b1179141ee4988dfa464d01275a, type: 3}
+  - id: Base/buyer/key_G_pressed
+    sprite: {fileID: 21300000, guid: b1e4dca2b18630e4eae2271f38db2bc2, type: 3}
+  - id: Base/buyer/key_H
+    sprite: {fileID: 21300000, guid: 16b3fd2a57a2a1a4f863df0f26096142, type: 3}
+  - id: Base/buyer/key_H_disabled
+    sprite: {fileID: 21300000, guid: 589b3f089d74c974496afda84db14a62, type: 3}
+  - id: Base/buyer/key_H_hover
+    sprite: {fileID: 21300000, guid: 2e792294a32a52a4cb1463fd03a070a1, type: 3}
+  - id: Base/buyer/key_H_pressed
+    sprite: {fileID: 21300000, guid: 5e5f2ba442a32df42a1bb87d7f89e9b3, type: 3}
+  - id: Base/buyer/key_I
+    sprite: {fileID: 21300000, guid: d7abf913700a1b04eba6ffbe06f8ddbb, type: 3}
+  - id: Base/buyer/key_I_disabled
+    sprite: {fileID: 21300000, guid: d6b98b979d1893745b04da7b65c321d8, type: 3}
+  - id: Base/buyer/key_I_hover
+    sprite: {fileID: 21300000, guid: 2a5393d3be482d642a2c5821992c2a73, type: 3}
+  - id: Base/buyer/key_I_pressed
+    sprite: {fileID: 21300000, guid: d6999eed13aaf1d4f8392e81492009ef, type: 3}
+  - id: Base/buyer/key_J
+    sprite: {fileID: 21300000, guid: 81c7d87a32041934090d891f84026d74, type: 3}
+  - id: Base/buyer/key_J_disabled
+    sprite: {fileID: 21300000, guid: 4510f245072535d4d8096900373efe82, type: 3}
+  - id: Base/buyer/key_J_hover
+    sprite: {fileID: 21300000, guid: 214a8ba84c5ba7544af0c24a0cc4efca, type: 3}
+  - id: Base/buyer/key_J_pressed
+    sprite: {fileID: 21300000, guid: e9fb5e218c2594f4f9392b7ed931f74e, type: 3}
+  - id: Base/buyer/key_K
+    sprite: {fileID: 21300000, guid: c6ce1c3315f9dbb4ca24192e5f9bfd58, type: 3}
+  - id: Base/buyer/key_K_disabled
+    sprite: {fileID: 21300000, guid: d9f39274f9c696b4ebf3e2d0af6770c7, type: 3}
+  - id: Base/buyer/key_K_hover
+    sprite: {fileID: 21300000, guid: 47bcb1b71ee39434dab31f7dd9bbdd07, type: 3}
+  - id: Base/buyer/key_K_pressed
+    sprite: {fileID: 21300000, guid: 2e94e9d7b709e9945802700c68a08d8e, type: 3}
+  - id: Base/buyer/key_L
+    sprite: {fileID: 21300000, guid: 9fb23e526c0f1954691b23142b1511f1, type: 3}
+  - id: Base/buyer/key_L_disabled
+    sprite: {fileID: 21300000, guid: 4029ff8135904e34597899e9257f442a, type: 3}
+  - id: Base/buyer/key_L_hover
+    sprite: {fileID: 21300000, guid: 036a47eb789f65a499200f033fc1ede7, type: 3}
+  - id: Base/buyer/key_L_pressed
+    sprite: {fileID: 21300000, guid: 270fd76443b5e484ea188792436f2e52, type: 3}
+  - id: Base/buyer/key_M
+    sprite: {fileID: 21300000, guid: 440c22d47ba5d1c4bb96b163c2a81fda, type: 3}
+  - id: Base/buyer/key_M_disabled
+    sprite: {fileID: 21300000, guid: 9ed11aae2be949e49a599705c3a32975, type: 3}
+  - id: Base/buyer/key_M_hover
+    sprite: {fileID: 21300000, guid: d6bc4cbae1c5ed945853c6b351624032, type: 3}
+  - id: Base/buyer/key_M_pressed
+    sprite: {fileID: 21300000, guid: 9f77c682796ec7d478b04487738b51f2, type: 3}
+  - id: Base/buyer/key_N
+    sprite: {fileID: 21300000, guid: 9f2cde40c196de24d99eab7fb86a8257, type: 3}
+  - id: Base/buyer/key_N_disabled
+    sprite: {fileID: 21300000, guid: 4356a53914798414d9ba1894e158c15b, type: 3}
+  - id: Base/buyer/key_N_hover
+    sprite: {fileID: 21300000, guid: aebbdd5b6d1bd96418ac0b9e0a871749, type: 3}
+  - id: Base/buyer/key_N_pressed
+    sprite: {fileID: 21300000, guid: f7eb65932a7dafd418760e6fc52db8d2, type: 3}
+  - id: Base/buyer/key_O
+    sprite: {fileID: 21300000, guid: 88732c6ad0694524b96c8432da6c309a, type: 3}
+  - id: Base/buyer/key_O_disabled
+    sprite: {fileID: 21300000, guid: a30d8477690b43d4a916d691f5279a35, type: 3}
+  - id: Base/buyer/key_O_hover
+    sprite: {fileID: 21300000, guid: 6f3a37184cb6cbc4f86f6352b8a13419, type: 3}
+  - id: Base/buyer/key_O_pressed
+    sprite: {fileID: 21300000, guid: c9b3e75b508191944a736c12d3270095, type: 3}
+  - id: Base/buyer/key_P
+    sprite: {fileID: 21300000, guid: 5ee3700901521f145a06dd5a012c74e4, type: 3}
+  - id: Base/buyer/key_P_disabled
+    sprite: {fileID: 21300000, guid: c6764038d0649894c8581290643de613, type: 3}
+  - id: Base/buyer/key_P_hover
+    sprite: {fileID: 21300000, guid: 8553a32d18cf650498b5c5542896cdcb, type: 3}
+  - id: Base/buyer/key_P_pressed
+    sprite: {fileID: 21300000, guid: 8a27ca4ef36298e42b6834d7abcadf34, type: 3}
+  - id: Base/buyer/key_Q
+    sprite: {fileID: 21300000, guid: 1da279f25e7a4494bae521d78aaf4d23, type: 3}
+  - id: Base/buyer/key_Q_disabled
+    sprite: {fileID: 21300000, guid: ea529bf71096ecf498cdf58c5550bd87, type: 3}
+  - id: Base/buyer/key_Q_hover
+    sprite: {fileID: 21300000, guid: 0f872dcdd79d6d3488a80fe01632c44e, type: 3}
+  - id: Base/buyer/key_Q_pressed
+    sprite: {fileID: 21300000, guid: d7a66177509da8f4ca258c4e4d44ed11, type: 3}
+  - id: Base/buyer/key_R
+    sprite: {fileID: 21300000, guid: 2da4f371fc26e504fb9dfe846635356a, type: 3}
+  - id: Base/buyer/key_R_disabled
+    sprite: {fileID: 21300000, guid: 3623d2853276de24dad8c9550c4cc413, type: 3}
+  - id: Base/buyer/key_R_hover
+    sprite: {fileID: 21300000, guid: 642a614d6ffadb244a7ecf279b7dac4b, type: 3}
+  - id: Base/buyer/key_R_pressed
+    sprite: {fileID: 21300000, guid: 74981b268179916458f39b44f6cc2c50, type: 3}
+  - id: Base/buyer/key_S
+    sprite: {fileID: 21300000, guid: 90e8ff98a2fd53f4bb3692fa820ac9d0, type: 3}
+  - id: Base/buyer/key_S_disabled
+    sprite: {fileID: 21300000, guid: dfab7d9f566979848b591a3cef9e1172, type: 3}
+  - id: Base/buyer/key_S_hover
+    sprite: {fileID: 21300000, guid: 9252c1730a67e9d4c988eee5b603895d, type: 3}
+  - id: Base/buyer/key_S_pressed
+    sprite: {fileID: 21300000, guid: 97c44155305cb0c4f9d06f461ba237df, type: 3}
+  - id: Base/buyer/key_T
+    sprite: {fileID: 21300000, guid: 317123e0c0ccae142bafac24339dd314, type: 3}
+  - id: Base/buyer/key_T_disabled
+    sprite: {fileID: 21300000, guid: 446005f84e414114c8519d074bc7f0f3, type: 3}
+  - id: Base/buyer/key_T_hover
+    sprite: {fileID: 21300000, guid: 51f02777ec01ed248a74c98a675edc8d, type: 3}
+  - id: Base/buyer/key_T_pressed
+    sprite: {fileID: 21300000, guid: f243f0ede238e65459176a54de071a43, type: 3}
+  - id: Base/buyer/key_U
+    sprite: {fileID: 21300000, guid: 7e6802f74ad95d04fa0f188b034edd44, type: 3}
+  - id: Base/buyer/key_U_disabled
+    sprite: {fileID: 21300000, guid: 15806880899ca634a84222975bb5807c, type: 3}
+  - id: Base/buyer/key_U_hover
+    sprite: {fileID: 21300000, guid: 89c92cb20c32ddc49ad2dace35eb9099, type: 3}
+  - id: Base/buyer/key_U_pressed
+    sprite: {fileID: 21300000, guid: c5cc13ecdc54ba747b7b76d6923375ee, type: 3}
+  - id: Base/buyer/key_V
+    sprite: {fileID: 21300000, guid: 94c29fe007cb4214cad3172662eb09e9, type: 3}
+  - id: Base/buyer/key_V_disabled
+    sprite: {fileID: 21300000, guid: b126fa801968c7b45a347536f23c5622, type: 3}
+  - id: Base/buyer/key_V_hover
+    sprite: {fileID: 21300000, guid: 1edb44d32c5fe5f4c9b512668cee2554, type: 3}
+  - id: Base/buyer/key_V_pressed
+    sprite: {fileID: 21300000, guid: 6e80ddb19da772b48bb213dd55174382, type: 3}
+  - id: Base/buyer/key_W
+    sprite: {fileID: 21300000, guid: 3edc14f932bfffb4e9247fe9a4d11a2b, type: 3}
+  - id: Base/buyer/key_W_disabled
+    sprite: {fileID: 21300000, guid: a6688b81e2376bc4cb65086abcce086a, type: 3}
+  - id: Base/buyer/key_W_hover
+    sprite: {fileID: 21300000, guid: d73b9a533f1cbe44d9cb9583a0dd362b, type: 3}
+  - id: Base/buyer/key_W_pressed
+    sprite: {fileID: 21300000, guid: 8f801162cf595f74b8101ac837e80697, type: 3}
+  - id: Base/buyer/key_X
+    sprite: {fileID: 21300000, guid: 435417bc03716da40bc470c4dab408b7, type: 3}
+  - id: Base/buyer/key_X_disabled
+    sprite: {fileID: 21300000, guid: 87c2bdb84dc72e0459bea53262e289d1, type: 3}
+  - id: Base/buyer/key_X_hover
+    sprite: {fileID: 21300000, guid: 457be39a2eda58c4695eae26b63ada7f, type: 3}
+  - id: Base/buyer/key_X_pressed
+    sprite: {fileID: 21300000, guid: e03365e7ab0ae1b49a259f548c2a0c75, type: 3}
+  - id: Base/buyer/key_Y
+    sprite: {fileID: 21300000, guid: 075eb8e8a4f1c31469e75c50372c1842, type: 3}
+  - id: Base/buyer/key_Y_disabled
+    sprite: {fileID: 21300000, guid: e6f1c4f1fa6fe7346a22d423d8248db1, type: 3}
+  - id: Base/buyer/key_Y_hover
+    sprite: {fileID: 21300000, guid: 63a73f7ee57c3c9418e13de0e33e841c, type: 3}
+  - id: Base/buyer/key_Y_pressed
+    sprite: {fileID: 21300000, guid: 28fb4d6042eebad44ba9de38897de4b4, type: 3}
+  - id: Base/buyer/key_Z
+    sprite: {fileID: 21300000, guid: 102c5279c3e8f4648b8d2aeb9bca22aa, type: 3}
+  - id: Base/buyer/key_Z_disabled
+    sprite: {fileID: 21300000, guid: 1e28618e05beda14d92c3bb7a056ade5, type: 3}
+  - id: Base/buyer/key_Z_hover
+    sprite: {fileID: 21300000, guid: 26755ad8adfad2d4ab10ec3c4ae9f9ba, type: 3}
+  - id: Base/buyer/key_Z_pressed
+    sprite: {fileID: 21300000, guid: 0b9c37f9b43a73343b5e1b74ee91012d, type: 3}
+  - id: Base/buyer/result_panel
+    sprite: {fileID: 21300000, guid: dc8b5faffec61a344be55e7eabac4d2e, type: 3}
+  - id: Base/buyer/search
+    sprite: {fileID: 21300000, guid: 7204e69a3526937459a9c9448fc939f9, type: 3}
+  - id: Base/buyer/search_caption
+    sprite: {fileID: 21300000, guid: 41864a7468082164d840090906e640b5, type: 3}
+  - id: Base/buyer/search_disabled
+    sprite: {fileID: 21300000, guid: a554d7cf95f2d4f41ba24d1e5f249e3d, type: 3}
+  - id: Base/buyer/search_hover
+    sprite: {fileID: 21300000, guid: 27ff54d271e16254f9f1c32caabb9ae1, type: 3}
+  - id: Base/buyer/search_pressed
+    sprite: {fileID: 21300000, guid: b7ec9d1c7a733fc4abd346b52456f2c6, type: 3}
+  - id: Base/buyer_found/background
+    sprite: {fileID: 21300000, guid: 06ae434a45797ce419c57fc5de426d43, type: 3}
+  - id: Base/buyer_found/chrome
+    sprite: {fileID: 21300000, guid: 01cfba6a04304924fa23d83c5cfdb5d2, type: 3}
+  - id: Base/buyer_found/close
+    sprite: {fileID: 21300000, guid: e3fff02487bb721499b5f879d501623d, type: 3}
+  - id: Base/buyer_found/close_disabled
+    sprite: {fileID: 21300000, guid: a2b77177f20de664ab569e29ab0b446e, type: 3}
+  - id: Base/buyer_found/close_hover
+    sprite: {fileID: 21300000, guid: 4c902265b7ead9a4193abb79f5e62351, type: 3}
+  - id: Base/buyer_found/close_pressed
+    sprite: {fileID: 21300000, guid: f83e4c8148cf4af428298b8003e5e6a2, type: 3}
+  - id: Base/buyer_found/code_slots
+    sprite: {fileID: 21300000, guid: b8ca9b7b62873214cb41bb722e41f795, type: 3}
+  - id: Base/buyer_found/display_frame
+    sprite: {fileID: 21300000, guid: 909b607751c32e84e825feffd8959dca, type: 3}
+  - id: Base/buyer_found/erase
+    sprite: {fileID: 21300000, guid: b1562f044a9dac747ab0ea829e6d4ee9, type: 3}
+  - id: Base/buyer_found/erase_disabled
+    sprite: {fileID: 21300000, guid: b775ed8ff1563fe488e2e789a050687c, type: 3}
+  - id: Base/buyer_found/erase_hover
+    sprite: {fileID: 21300000, guid: 5b43b46012d5beb4daf9eabcea6b1320, type: 3}
+  - id: Base/buyer_found/erase_pressed
+    sprite: {fileID: 21300000, guid: a827fc153f7742140a004f15e68f49b6, type: 3}
+  - id: Base/buyer_found/key_0
+    sprite: {fileID: 21300000, guid: cbd8ee1040c949e4e82e52a3fe878801, type: 3}
+  - id: Base/buyer_found/key_0_disabled
+    sprite: {fileID: 21300000, guid: 59e10b97f52a13d43ad0526135761d53, type: 3}
+  - id: Base/buyer_found/key_0_hover
+    sprite: {fileID: 21300000, guid: 38e13eebf614b4f4ca3aeda3f84c46f0, type: 3}
+  - id: Base/buyer_found/key_0_pressed
+    sprite: {fileID: 21300000, guid: b03eb4642cae2504c8d01eac0217a02d, type: 3}
+  - id: Base/buyer_found/key_1
+    sprite: {fileID: 21300000, guid: 98952b503df8128479286936607e1873, type: 3}
+  - id: Base/buyer_found/key_1_disabled
+    sprite: {fileID: 21300000, guid: d4c2e06dd1fef33439703a7acf80cf02, type: 3}
+  - id: Base/buyer_found/key_1_hover
+    sprite: {fileID: 21300000, guid: 83810f2a616720a4f9e7f623a202a566, type: 3}
+  - id: Base/buyer_found/key_1_pressed
+    sprite: {fileID: 21300000, guid: 8b470def175432941bb2d90c439d0633, type: 3}
+  - id: Base/buyer_found/key_2
+    sprite: {fileID: 21300000, guid: b69e578db65fdc849a934671579354ec, type: 3}
+  - id: Base/buyer_found/key_2_disabled
+    sprite: {fileID: 21300000, guid: 1743ca52f9b4a1f45bc445eeaa9cebdf, type: 3}
+  - id: Base/buyer_found/key_2_hover
+    sprite: {fileID: 21300000, guid: 4a28a4a1599f4d04b8541e40ac034681, type: 3}
+  - id: Base/buyer_found/key_2_pressed
+    sprite: {fileID: 21300000, guid: 47f3b7dae4e71c548922aaeaf2943aa5, type: 3}
+  - id: Base/buyer_found/key_3
+    sprite: {fileID: 21300000, guid: bbbf18d665df7fb488099ca71c601d6b, type: 3}
+  - id: Base/buyer_found/key_3_disabled
+    sprite: {fileID: 21300000, guid: ad06eaeea4e0eab44906ee3d3047b34d, type: 3}
+  - id: Base/buyer_found/key_3_hover
+    sprite: {fileID: 21300000, guid: 866f4eb728000cc46be9a48ada8e5d96, type: 3}
+  - id: Base/buyer_found/key_3_pressed
+    sprite: {fileID: 21300000, guid: 49dff6dd4a107f04f8caf78efb3a5474, type: 3}
+  - id: Base/buyer_found/key_4
+    sprite: {fileID: 21300000, guid: c806c17cfc33a1e47b8f92daf24f507b, type: 3}
+  - id: Base/buyer_found/key_4_disabled
+    sprite: {fileID: 21300000, guid: 6ba7b6d8cfa1acf48b5773f98bb5c63f, type: 3}
+  - id: Base/buyer_found/key_4_hover
+    sprite: {fileID: 21300000, guid: c6ce5a2293a0a174aa4439fb6135e6d0, type: 3}
+  - id: Base/buyer_found/key_4_pressed
+    sprite: {fileID: 21300000, guid: e57f2703ca3a7af4cb1b54dcec6dd109, type: 3}
+  - id: Base/buyer_found/key_5
+    sprite: {fileID: 21300000, guid: 32522de46cdc7824b9d923fe16447d3e, type: 3}
+  - id: Base/buyer_found/key_5_disabled
+    sprite: {fileID: 21300000, guid: c342fe62ac14193458ec66d5c64c9539, type: 3}
+  - id: Base/buyer_found/key_5_hover
+    sprite: {fileID: 21300000, guid: 957b1090b3e1cbb4a862a6e6534e54b1, type: 3}
+  - id: Base/buyer_found/key_5_pressed
+    sprite: {fileID: 21300000, guid: ce28a0ab3e6f94f4aa453c4b6881a41a, type: 3}
+  - id: Base/buyer_found/key_6
+    sprite: {fileID: 21300000, guid: ca065e6f90eb4dd409afdd8dc06f4e98, type: 3}
+  - id: Base/buyer_found/key_6_disabled
+    sprite: {fileID: 21300000, guid: 5c816c5320c81aa4991589270571be36, type: 3}
+  - id: Base/buyer_found/key_6_hover
+    sprite: {fileID: 21300000, guid: 34ede734f91932847a9ddf5c86fefe19, type: 3}
+  - id: Base/buyer_found/key_6_pressed
+    sprite: {fileID: 21300000, guid: 888d3bfed6e364b43951b92b340bca12, type: 3}
+  - id: Base/buyer_found/key_7
+    sprite: {fileID: 21300000, guid: f3cc07d5ed30fa945a1cdfec76f0bdb5, type: 3}
+  - id: Base/buyer_found/key_7_disabled
+    sprite: {fileID: 21300000, guid: 36ff9269a9e6cae41b8c0a9979627a59, type: 3}
+  - id: Base/buyer_found/key_7_hover
+    sprite: {fileID: 21300000, guid: 732bb797336cdea4f84aaf49fa880055, type: 3}
+  - id: Base/buyer_found/key_7_pressed
+    sprite: {fileID: 21300000, guid: 8dab19b2d07fecf4ab1ea6f296e07d17, type: 3}
+  - id: Base/buyer_found/key_8
+    sprite: {fileID: 21300000, guid: 3dec0c2866b407646ad3c7a50aa12525, type: 3}
+  - id: Base/buyer_found/key_8_disabled
+    sprite: {fileID: 21300000, guid: cf6f9d5701676934387fe39c6ca753c5, type: 3}
+  - id: Base/buyer_found/key_8_hover
+    sprite: {fileID: 21300000, guid: 1faef70eb5bcbda4c81d7ca643cc8218, type: 3}
+  - id: Base/buyer_found/key_8_pressed
+    sprite: {fileID: 21300000, guid: dc14e60cac21781468c07b65d0180c4c, type: 3}
+  - id: Base/buyer_found/key_9
+    sprite: {fileID: 21300000, guid: a4967dbb1a4442442a0da1a084ac7ede, type: 3}
+  - id: Base/buyer_found/key_9_disabled
+    sprite: {fileID: 21300000, guid: 55da2ac846e0cf14ebb1955b69fa27f0, type: 3}
+  - id: Base/buyer_found/key_9_hover
+    sprite: {fileID: 21300000, guid: d06c31fa269267e4bb14e6d7d1190c75, type: 3}
+  - id: Base/buyer_found/key_9_pressed
+    sprite: {fileID: 21300000, guid: 1d268b2b4ef965f48ad285610865484b, type: 3}
+  - id: Base/buyer_found/key_A
+    sprite: {fileID: 21300000, guid: 03cea1f5c7214bc488445730099d79e6, type: 3}
+  - id: Base/buyer_found/key_A_disabled
+    sprite: {fileID: 21300000, guid: 27a107a1cb684a246ab3bd1591e2e978, type: 3}
+  - id: Base/buyer_found/key_A_hover
+    sprite: {fileID: 21300000, guid: 44376f1a365b6ce4ebdf92a01d831f97, type: 3}
+  - id: Base/buyer_found/key_A_pressed
+    sprite: {fileID: 21300000, guid: b709029d5dae2f74692a77a64820a669, type: 3}
+  - id: Base/buyer_found/key_B
+    sprite: {fileID: 21300000, guid: f12976a74f340664aa3e04a887fe73b0, type: 3}
+  - id: Base/buyer_found/key_B_disabled
+    sprite: {fileID: 21300000, guid: 6b423843de115254ebeffd582cb19133, type: 3}
+  - id: Base/buyer_found/key_B_hover
+    sprite: {fileID: 21300000, guid: 1a0c77267b6cb1446acf95424e5acf5c, type: 3}
+  - id: Base/buyer_found/key_B_pressed
+    sprite: {fileID: 21300000, guid: d4562659560683747aada803d9bc360a, type: 3}
+  - id: Base/buyer_found/key_C
+    sprite: {fileID: 21300000, guid: 7915938125181bd458d1ff056eea3049, type: 3}
+  - id: Base/buyer_found/key_C_disabled
+    sprite: {fileID: 21300000, guid: f68e78c1a399b6d49b557eaf63378481, type: 3}
+  - id: Base/buyer_found/key_C_hover
+    sprite: {fileID: 21300000, guid: 29d7ff84e9f7a0a4cb42a637216cc8ca, type: 3}
+  - id: Base/buyer_found/key_C_pressed
+    sprite: {fileID: 21300000, guid: 6eb4f1c656619d648968e8b23b5a5af7, type: 3}
+  - id: Base/buyer_found/key_D
+    sprite: {fileID: 21300000, guid: 71b1db68252a40f449ac079502f2b403, type: 3}
+  - id: Base/buyer_found/key_D_disabled
+    sprite: {fileID: 21300000, guid: b2a7d8d1d909f0149b0f5586e7809aa4, type: 3}
+  - id: Base/buyer_found/key_D_hover
+    sprite: {fileID: 21300000, guid: e730f3828de2037419c0a172cc1051c6, type: 3}
+  - id: Base/buyer_found/key_D_pressed
+    sprite: {fileID: 21300000, guid: ea55f6ace375e484c8fa2169f870e879, type: 3}
+  - id: Base/buyer_found/key_E
+    sprite: {fileID: 21300000, guid: 5f0facc32bd110d4b8d65c8739d68fd2, type: 3}
+  - id: Base/buyer_found/key_E_disabled
+    sprite: {fileID: 21300000, guid: d3da9728f4d75d946a54171130f444f3, type: 3}
+  - id: Base/buyer_found/key_E_hover
+    sprite: {fileID: 21300000, guid: 31ce4ce1944dfcb4bbf5ed60551a93a4, type: 3}
+  - id: Base/buyer_found/key_E_pressed
+    sprite: {fileID: 21300000, guid: a2e1903b1e42bcc438fe89fca412b2c9, type: 3}
+  - id: Base/buyer_found/key_F
+    sprite: {fileID: 21300000, guid: 555cacd5e3fdbf342b84f958a8903b72, type: 3}
+  - id: Base/buyer_found/key_F_disabled
+    sprite: {fileID: 21300000, guid: 01f2ae301123ca149bd87029ae5e47a1, type: 3}
+  - id: Base/buyer_found/key_F_hover
+    sprite: {fileID: 21300000, guid: d4cc8c85834fe5a48abf2973488f83e1, type: 3}
+  - id: Base/buyer_found/key_F_pressed
+    sprite: {fileID: 21300000, guid: 563d558874d6fda4997ef9a7dd1cb990, type: 3}
+  - id: Base/buyer_found/key_G
+    sprite: {fileID: 21300000, guid: 334fc196a6abcff40acfca0ad825ede1, type: 3}
+  - id: Base/buyer_found/key_G_disabled
+    sprite: {fileID: 21300000, guid: b6c8c63afd8ab2e47a5f7571fbce832c, type: 3}
+  - id: Base/buyer_found/key_G_hover
+    sprite: {fileID: 21300000, guid: b0dfd07a13fd57e4f8e3e1502cd77e01, type: 3}
+  - id: Base/buyer_found/key_G_pressed
+    sprite: {fileID: 21300000, guid: 4727e6271a71480449d758f873e6cd38, type: 3}
+  - id: Base/buyer_found/key_H
+    sprite: {fileID: 21300000, guid: b4c80a4cd6a32e74bb054cae8d1c7120, type: 3}
+  - id: Base/buyer_found/key_H_disabled
+    sprite: {fileID: 21300000, guid: 87219a7f447537749b587ede4f1509bd, type: 3}
+  - id: Base/buyer_found/key_H_hover
+    sprite: {fileID: 21300000, guid: b0f4cdf72c0c1144ea93d0f330263135, type: 3}
+  - id: Base/buyer_found/key_H_pressed
+    sprite: {fileID: 21300000, guid: 9d1c8926d85a0cc4f8d35679ae5760bd, type: 3}
+  - id: Base/buyer_found/key_I
+    sprite: {fileID: 21300000, guid: 45711f9c2c18cb743aa5c25883185276, type: 3}
+  - id: Base/buyer_found/key_I_disabled
+    sprite: {fileID: 21300000, guid: 69109923da8965a429412cb8b54446df, type: 3}
+  - id: Base/buyer_found/key_I_hover
+    sprite: {fileID: 21300000, guid: d4f28f8df06324c4bb91b09076064d62, type: 3}
+  - id: Base/buyer_found/key_I_pressed
+    sprite: {fileID: 21300000, guid: 6fe3e411e207df946baafd307b94f905, type: 3}
+  - id: Base/buyer_found/key_J
+    sprite: {fileID: 21300000, guid: 71fc47eed162d3044a61cc47dee434a8, type: 3}
+  - id: Base/buyer_found/key_J_disabled
+    sprite: {fileID: 21300000, guid: cccbbee8de6be034ba3859ea2bc92116, type: 3}
+  - id: Base/buyer_found/key_J_hover
+    sprite: {fileID: 21300000, guid: 7eb181952aa4bd943bc3981557d781cb, type: 3}
+  - id: Base/buyer_found/key_J_pressed
+    sprite: {fileID: 21300000, guid: be6836d733fb27943a2d06ce8f99541f, type: 3}
+  - id: Base/buyer_found/key_K
+    sprite: {fileID: 21300000, guid: 28b4d0d0d4d8df3458a37bf25c5525a0, type: 3}
+  - id: Base/buyer_found/key_K_disabled
+    sprite: {fileID: 21300000, guid: a60c7f1847c669d4b8bb0d8624b46433, type: 3}
+  - id: Base/buyer_found/key_K_hover
+    sprite: {fileID: 21300000, guid: 36b17037906cd4d4e8f6b12c8cfaf156, type: 3}
+  - id: Base/buyer_found/key_K_pressed
+    sprite: {fileID: 21300000, guid: beca3b82beed8e94da758562f85d6ff8, type: 3}
+  - id: Base/buyer_found/key_L
+    sprite: {fileID: 21300000, guid: 8f955778d3f7ea0489749704fa997c12, type: 3}
+  - id: Base/buyer_found/key_L_disabled
+    sprite: {fileID: 21300000, guid: 0a7c5b07638b73c41af820fd5720874f, type: 3}
+  - id: Base/buyer_found/key_L_hover
+    sprite: {fileID: 21300000, guid: e28eb32fcb1553342b532e14cf750b20, type: 3}
+  - id: Base/buyer_found/key_L_pressed
+    sprite: {fileID: 21300000, guid: 8b90b1771485a344b800cd181025d626, type: 3}
+  - id: Base/buyer_found/key_M
+    sprite: {fileID: 21300000, guid: 9aef324e25d1809489d6445070c12cfb, type: 3}
+  - id: Base/buyer_found/key_M_disabled
+    sprite: {fileID: 21300000, guid: 8e56b4d440d2b81499ffbdc0993f1402, type: 3}
+  - id: Base/buyer_found/key_M_hover
+    sprite: {fileID: 21300000, guid: c296f9412119f2a428da8cfd20279f83, type: 3}
+  - id: Base/buyer_found/key_M_pressed
+    sprite: {fileID: 21300000, guid: d8f927816058cd24180ed14207800d8f, type: 3}
+  - id: Base/buyer_found/key_N
+    sprite: {fileID: 21300000, guid: d5520896cdeca734ebb31474523668f4, type: 3}
+  - id: Base/buyer_found/key_N_disabled
+    sprite: {fileID: 21300000, guid: 47fc41eff58dc01438df3006142dacc1, type: 3}
+  - id: Base/buyer_found/key_N_hover
+    sprite: {fileID: 21300000, guid: 4da783c88d1809947829521f0f12a05a, type: 3}
+  - id: Base/buyer_found/key_N_pressed
+    sprite: {fileID: 21300000, guid: 040f389fc323a564e96d6d6accf63f7c, type: 3}
+  - id: Base/buyer_found/key_O
+    sprite: {fileID: 21300000, guid: 00b1b018550f52246b8d3bfaf9f482a7, type: 3}
+  - id: Base/buyer_found/key_O_disabled
+    sprite: {fileID: 21300000, guid: 5e2d22c7ee48c024c9a5bbac16fb0bc8, type: 3}
+  - id: Base/buyer_found/key_O_hover
+    sprite: {fileID: 21300000, guid: 40ffaceeadc07014988215b28ef42bff, type: 3}
+  - id: Base/buyer_found/key_O_pressed
+    sprite: {fileID: 21300000, guid: dd1288761c169b843a3b4425e2af964d, type: 3}
+  - id: Base/buyer_found/key_P
+    sprite: {fileID: 21300000, guid: ef362db2fb805c84a8c22e282acd1e57, type: 3}
+  - id: Base/buyer_found/key_P_disabled
+    sprite: {fileID: 21300000, guid: abe9a27b941f2484294d4dc502fee170, type: 3}
+  - id: Base/buyer_found/key_P_hover
+    sprite: {fileID: 21300000, guid: 8d1aa3484622f014caf222def4a86162, type: 3}
+  - id: Base/buyer_found/key_P_pressed
+    sprite: {fileID: 21300000, guid: 53160d78c3355304fa0648bac202a8b3, type: 3}
+  - id: Base/buyer_found/key_Q
+    sprite: {fileID: 21300000, guid: 4a16d9edf08c43a4991083b7442574bb, type: 3}
+  - id: Base/buyer_found/key_Q_disabled
+    sprite: {fileID: 21300000, guid: ea2e77ef35f73c648a05f9f19603769e, type: 3}
+  - id: Base/buyer_found/key_Q_hover
+    sprite: {fileID: 21300000, guid: 02e883a4a8731cf4b852a1234d3b03af, type: 3}
+  - id: Base/buyer_found/key_Q_pressed
+    sprite: {fileID: 21300000, guid: 4b300f4b3fc908946a84523089346695, type: 3}
+  - id: Base/buyer_found/key_R
+    sprite: {fileID: 21300000, guid: d54ca5e623234cd44a767d9a34d75259, type: 3}
+  - id: Base/buyer_found/key_R_disabled
+    sprite: {fileID: 21300000, guid: 7dad4f7b1952f934ea6e1d0534578379, type: 3}
+  - id: Base/buyer_found/key_R_hover
+    sprite: {fileID: 21300000, guid: 21bf48f7df0ddcd46ba4c813a23bf857, type: 3}
+  - id: Base/buyer_found/key_R_pressed
+    sprite: {fileID: 21300000, guid: 1d51e0e66ad160644838bd91b042b8e1, type: 3}
+  - id: Base/buyer_found/key_S
+    sprite: {fileID: 21300000, guid: 453dd5eb30865e447a727d9112e7163f, type: 3}
+  - id: Base/buyer_found/key_S_disabled
+    sprite: {fileID: 21300000, guid: 5b9d651d3df284b419e85a636d4bb151, type: 3}
+  - id: Base/buyer_found/key_S_hover
+    sprite: {fileID: 21300000, guid: 8f90e482b54b8d2488bc7c17c3358a4c, type: 3}
+  - id: Base/buyer_found/key_S_pressed
+    sprite: {fileID: 21300000, guid: c6dcf6522aa1d194f9879da41819e849, type: 3}
+  - id: Base/buyer_found/key_T
+    sprite: {fileID: 21300000, guid: 4fb2d546193cd68488c5bb2b6a195945, type: 3}
+  - id: Base/buyer_found/key_T_disabled
+    sprite: {fileID: 21300000, guid: 66e8788fc4adf334491d2a433e987349, type: 3}
+  - id: Base/buyer_found/key_T_hover
+    sprite: {fileID: 21300000, guid: aafae85fbe535814b98032d9f15ecc20, type: 3}
+  - id: Base/buyer_found/key_T_pressed
+    sprite: {fileID: 21300000, guid: e5afd1c75efb7db43960cf99cc6aefe4, type: 3}
+  - id: Base/buyer_found/key_U
+    sprite: {fileID: 21300000, guid: df9885c73e2d64f40a7b78b5bba763a1, type: 3}
+  - id: Base/buyer_found/key_U_disabled
+    sprite: {fileID: 21300000, guid: 013f7c1b9137a3846aa4d69c1ce501b3, type: 3}
+  - id: Base/buyer_found/key_U_hover
+    sprite: {fileID: 21300000, guid: c51a32a989ae6cc4f981608b0bf61fc0, type: 3}
+  - id: Base/buyer_found/key_U_pressed
+    sprite: {fileID: 21300000, guid: 2339bba27dfd1e343a4dcb99396d9c4f, type: 3}
+  - id: Base/buyer_found/key_V
+    sprite: {fileID: 21300000, guid: c08dbb1475e0a0e4496508fd8cafeccb, type: 3}
+  - id: Base/buyer_found/key_V_disabled
+    sprite: {fileID: 21300000, guid: 676c893206182af439ecf37d136deb25, type: 3}
+  - id: Base/buyer_found/key_V_hover
+    sprite: {fileID: 21300000, guid: 0ece3837abf3df94daee98c750f09ba3, type: 3}
+  - id: Base/buyer_found/key_V_pressed
+    sprite: {fileID: 21300000, guid: 959809c03a8397947aade318737bca8b, type: 3}
+  - id: Base/buyer_found/key_W
+    sprite: {fileID: 21300000, guid: bb9ec8561b6440c4fa8bf3dab2a5eaa6, type: 3}
+  - id: Base/buyer_found/key_W_disabled
+    sprite: {fileID: 21300000, guid: 1295f0f3610b5aa4a905dff130367341, type: 3}
+  - id: Base/buyer_found/key_W_hover
+    sprite: {fileID: 21300000, guid: e3efa316cfbc9f74cb669136eb532bfc, type: 3}
+  - id: Base/buyer_found/key_W_pressed
+    sprite: {fileID: 21300000, guid: d956054bc235d404bb002976e349c8a3, type: 3}
+  - id: Base/buyer_found/key_X
+    sprite: {fileID: 21300000, guid: 1daf5c69401b2c442920a904e3723c5c, type: 3}
+  - id: Base/buyer_found/key_X_disabled
+    sprite: {fileID: 21300000, guid: b9ed5119c88e6474db48b1ef77bdbc02, type: 3}
+  - id: Base/buyer_found/key_X_hover
+    sprite: {fileID: 21300000, guid: f2c8e522c85f8b6429d8ecaf57546e74, type: 3}
+  - id: Base/buyer_found/key_X_pressed
+    sprite: {fileID: 21300000, guid: 645a18403e2d0c64c91f1979d6d7463e, type: 3}
+  - id: Base/buyer_found/key_Y
+    sprite: {fileID: 21300000, guid: 1cab0476ddf267d4fb9484119b9e700a, type: 3}
+  - id: Base/buyer_found/key_Y_disabled
+    sprite: {fileID: 21300000, guid: ff4a0add00d23294f880e27413ad92ca, type: 3}
+  - id: Base/buyer_found/key_Y_hover
+    sprite: {fileID: 21300000, guid: 117e8c5f1171fc546886ab65f2cbdd3b, type: 3}
+  - id: Base/buyer_found/key_Y_pressed
+    sprite: {fileID: 21300000, guid: 2687079f68784b14b913c0bde6408770, type: 3}
+  - id: Base/buyer_found/key_Z
+    sprite: {fileID: 21300000, guid: 0bd34723d1f8f6c48a6668a5ab9270f3, type: 3}
+  - id: Base/buyer_found/key_Z_disabled
+    sprite: {fileID: 21300000, guid: 960d2205310159b4c8cd21e9dbbb3106, type: 3}
+  - id: Base/buyer_found/key_Z_hover
+    sprite: {fileID: 21300000, guid: adbc42ce1a901c04ea824905a35aa305, type: 3}
+  - id: Base/buyer_found/key_Z_pressed
+    sprite: {fileID: 21300000, guid: 8edb124930bd71c429407d94c3a93fec, type: 3}
+  - id: Base/buyer_found/result_labels
+    sprite: {fileID: 21300000, guid: 1294d193abd7f314b81f13cc5c6185d9, type: 3}
+  - id: Base/buyer_found/result_panel
+    sprite: {fileID: 21300000, guid: 156ed052d94b2af4fa2af78ea9877734, type: 3}
+  - id: Base/buyer_found/sample_code
+    sprite: {fileID: 21300000, guid: 390e423130cbe1a45a72704a6efb2713, type: 3}
+  - id: Base/buyer_found/sample_details
+    sprite: {fileID: 21300000, guid: 8f57a3b5e00461c4ab582e45025267c1, type: 3}
+  - id: Base/buyer_found/sample_total
+    sprite: {fileID: 21300000, guid: b4b4082b7a6553149be4b929d66039aa, type: 3}
+  - id: Base/buyer_found/search
+    sprite: {fileID: 21300000, guid: 28bcaf31a944f674ebcefece65069ca9, type: 3}
+  - id: Base/buyer_found/search_caption
+    sprite: {fileID: 21300000, guid: db7d1e5d4c2a3fc43aafb90d2640af38, type: 3}
+  - id: Base/buyer_found/search_disabled
+    sprite: {fileID: 21300000, guid: c9aa6080a0c436c40ba7e2f8b24f6cb7, type: 3}
+  - id: Base/buyer_found/search_hover
+    sprite: {fileID: 21300000, guid: 1693ac1a1098fe443a1a670b945272ec, type: 3}
+  - id: Base/buyer_found/search_pressed
+    sprite: {fileID: 21300000, guid: 71084b2897a9dee4ba3961b38ae1dab3, type: 3}
+  - id: Base/desktop/background
+    sprite: {fileID: 21300000, guid: 5e8a4b39f29cff5408e4c82b364df362, type: 3}
+  - id: Base/desktop/icon_buyer
+    sprite: {fileID: 21300000, guid: 86d3c67c532126047bc45b8472a83108, type: 3}
+  - id: Base/desktop/icon_buyer_found
+    sprite: {fileID: 21300000, guid: 40c5d02db69718e419e748cff77ab6c4, type: 3}
+  - id: Base/desktop/icon_price_list
+    sprite: {fileID: 21300000, guid: 0cc2697671aa3e541a2dbe1e9280b132, type: 3}
+  - id: Base/desktop/icon_printer
+    sprite: {fileID: 21300000, guid: e00bb029b44092b458c50672ed930f37, type: 3}
+  - id: Base/desktop/label_buyer
+    sprite: {fileID: 21300000, guid: c47a315479101e84ca501999a3326b27, type: 3}
+  - id: Base/desktop/label_buyer_found
+    sprite: {fileID: 21300000, guid: 572a79b46e196a24393048f3d4afe5fd, type: 3}
+  - id: Base/desktop/label_price_list
+    sprite: {fileID: 21300000, guid: 23b1de8d0f3cf1248a4b8b79af210e4b, type: 3}
+  - id: Base/desktop/label_printer
+    sprite: {fileID: 21300000, guid: 6a165e4edfa6fed4ca300fa435c740a4, type: 3}
+  - id: Base/desktop/start_button
+    sprite: {fileID: 21300000, guid: 84836f484b81215499abbadcc0c00ba2, type: 3}
+  - id: Base/desktop/taskbar
+    sprite: {fileID: 21300000, guid: 72a858eeb912d6a44899facb51568706, type: 3}
+  - id: Base/desktop/unread_badge
+    sprite: {fileID: 21300000, guid: fc452969e90170345b16e086c4baa8c9, type: 3}
+  - id: Base/desktop/wallpaper_logo
+    sprite: {fileID: 21300000, guid: e8e70356cd016064486818215d9d7713, type: 3}
+  - id: Base/desktop/wallpaper_shadow
+    sprite: {fileID: 21300000, guid: d73cfd891878f984c9bd8df1bc84b25a, type: 3}
+  - id: Base/logo_reference
+    sprite: {fileID: 21300000, guid: 4c912f078e2c6e14f8c5bbb1f3035591, type: 3}
+  - id: Base/mail/background
+    sprite: {fileID: 21300000, guid: 9831f71480f98c64989aa6ac66a08cc2, type: 3}
+  - id: Base/mail/chrome
+    sprite: {fileID: 21300000, guid: e473f627160e7ab4c9093fe22c606718, type: 3}
+  - id: Base/mail/close
+    sprite: {fileID: 21300000, guid: f1a564f653960284db23dabac6a89e8c, type: 3}
+  - id: Base/mail/close_disabled
+    sprite: {fileID: 21300000, guid: b70dc42571e691f46b5e7dae4afb9a9e, type: 3}
+  - id: Base/mail/close_hover
+    sprite: {fileID: 21300000, guid: 2c3a6854087c082419f469842d5d549e, type: 3}
+  - id: Base/mail/close_pressed
+    sprite: {fileID: 21300000, guid: c8f6a56cee3e21948ba5d6b933719459, type: 3}
+  - id: Base/mail/folders_panel
+    sprite: {fileID: 21300000, guid: e619307b5d36b544d9128fdb7d1f4608, type: 3}
+  - id: Base/mail/inbox
+    sprite: {fileID: 21300000, guid: 57b4d3333c4c5e044936f12ff4ff794b, type: 3}
+  - id: Base/mail/inbox_disabled
+    sprite: {fileID: 21300000, guid: ac0747cf87c80bf419f75a0cf92851d8, type: 3}
+  - id: Base/mail/inbox_hover
+    sprite: {fileID: 21300000, guid: 00f0044912c9bf84f8bdd12996e9894d, type: 3}
+  - id: Base/mail/inbox_pressed
+    sprite: {fileID: 21300000, guid: 111bf4e49d6ec754e90cf689c12fcbaa, type: 3}
+  - id: Base/mail/reading_panel
+    sprite: {fileID: 21300000, guid: 185cf7c8bcd2b8044acbcb5b3a729f32, type: 3}
+  - id: Base/mail/sample_message
+    sprite: {fileID: 21300000, guid: 0db5a81be5e1fd640b6eaf6efde7d8e5, type: 3}
+  - id: Base/preview/buyer
+    sprite: {fileID: 21300000, guid: dcaa9980b04e66d42999b66d20ada339, type: 3}
+  - id: Base/preview/buyer_found
+    sprite: {fileID: 21300000, guid: 3db08e5a7c772be4ca741eaa7b97dd67, type: 3}
+  - id: Base/preview/desktop
+    sprite: {fileID: 21300000, guid: 756e8b3cf220b9e4bb33509770a28a4a, type: 3}
+  - id: Base/preview/mail
+    sprite: {fileID: 21300000, guid: a6bee97fa59919c44958c42adbc2adc9, type: 3}
+  - id: Base/preview/price_list
+    sprite: {fileID: 21300000, guid: fe279732453054c4fba5e364be92e08d, type: 3}
+  - id: Base/preview/printer
+    sprite: {fileID: 21300000, guid: aed4edc620ba64242a8bc0d15b35673c, type: 3}
+  - id: Base/preview/printer_contents
+    sprite: {fileID: 21300000, guid: b49c1e604020cef45b994cf1e5714bbc, type: 3}
+  - id: Base/preview/printer_country
+    sprite: {fileID: 21300000, guid: 6fb8bc34b27144944b294f823858b13a, type: 3}
+  - id: Base/price_list/background
+    sprite: {fileID: 21300000, guid: 6b687ddd8fab4044b95e91203e8f0047, type: 3}
+  - id: Base/price_list/chrome
+    sprite: {fileID: 21300000, guid: 295872f52490d8946bf5fb55ee47b3db, type: 3}
+  - id: Base/price_list/close
+    sprite: {fileID: 21300000, guid: cf1c54c59a2fa7b43b848f1fc4e9fce8, type: 3}
+  - id: Base/price_list/close_disabled
+    sprite: {fileID: 21300000, guid: b823debbd827be44b9917704a7ddfc7b, type: 3}
+  - id: Base/price_list/close_hover
+    sprite: {fileID: 21300000, guid: a9054d01cb6f47942b9372a5c338ab73, type: 3}
+  - id: Base/price_list/close_pressed
+    sprite: {fileID: 21300000, guid: 30bd7685eace3704589f816d16585ea4, type: 3}
+  - id: Base/price_list/price_01
+    sprite: {fileID: 21300000, guid: 5e7752470f97be341b4a8ee5487316b8, type: 3}
+  - id: Base/price_list/price_02
+    sprite: {fileID: 21300000, guid: a5d85006d1ae75f478cdac7e2fb77989, type: 3}
+  - id: Base/price_list/price_03
+    sprite: {fileID: 21300000, guid: fe7a4d4cd97bbf948861a6c6feb89149, type: 3}
+  - id: Base/price_list/price_04
+    sprite: {fileID: 21300000, guid: 40e203fe0029f1946a096d97358f38c1, type: 3}
+  - id: Base/price_list/price_05
+    sprite: {fileID: 21300000, guid: 0fd6d742ce2da8641a5e9ac3eb7bd8ec, type: 3}
+  - id: Base/price_list/price_06
+    sprite: {fileID: 21300000, guid: ba8e8fd1d3b155044a0ff92c3e6ee3fe, type: 3}
+  - id: Base/price_list/price_07
+    sprite: {fileID: 21300000, guid: ff6a69bafd44a3a4783d809f9f6675b1, type: 3}
+  - id: Base/price_list/price_08
+    sprite: {fileID: 21300000, guid: 137121caca836574281a6adc689b5af9, type: 3}
+  - id: Base/price_list/price_09
+    sprite: {fileID: 21300000, guid: d76c921b09cac3249b0419699f1ff827, type: 3}
+  - id: Base/price_list/price_10
+    sprite: {fileID: 21300000, guid: f681821f4c0455443b0d48f9f744fdcb, type: 3}
+  - id: Base/price_list/price_11
+    sprite: {fileID: 21300000, guid: fc95c923075b63a409e31295e40659f1, type: 3}
+  - id: Base/price_list/price_12
+    sprite: {fileID: 21300000, guid: 16cb683f3450fd84c9d65e319d56f753, type: 3}
+  - id: Base/price_list/price_13
+    sprite: {fileID: 21300000, guid: a345a74cc48618b43ab7ef7479b95b34, type: 3}
+  - id: Base/price_list/price_14
+    sprite: {fileID: 21300000, guid: 4c31bfe8f8443c4418b617e9d7ab1f2f, type: 3}
+  - id: Base/price_list/price_heading
+    sprite: {fileID: 21300000, guid: d402a2557a5909a4ebbdc6ba7a423793, type: 3}
+  - id: Base/price_list/price_panel
+    sprite: {fileID: 21300000, guid: c0bba770041ad1c4396bb5c443a37e5c, type: 3}
+  - id: Base/price_list/product_01
+    sprite: {fileID: 21300000, guid: 40d62330f1a8ccb46b28eb49ab61a0b6, type: 3}
+  - id: Base/price_list/product_02
+    sprite: {fileID: 21300000, guid: 72bbd95fec5ad644484055aa53633ad9, type: 3}
+  - id: Base/price_list/product_03
+    sprite: {fileID: 21300000, guid: bff0b23f9b13e5547a8b83102a32cabc, type: 3}
+  - id: Base/price_list/product_04
+    sprite: {fileID: 21300000, guid: 75d425fc0e6fa814a911223a7943d305, type: 3}
+  - id: Base/price_list/product_05
+    sprite: {fileID: 21300000, guid: 8e88ead230fb0cb48aeb7f8102b5405b, type: 3}
+  - id: Base/price_list/product_06
+    sprite: {fileID: 21300000, guid: 00ddd24fb9ae8a344a3e556d22cab786, type: 3}
+  - id: Base/price_list/product_07
+    sprite: {fileID: 21300000, guid: c99728e64db19ee4b86a3c7e8558babe, type: 3}
+  - id: Base/price_list/product_08
+    sprite: {fileID: 21300000, guid: 098e1e2015ac98d40869528bea4c88a5, type: 3}
+  - id: Base/price_list/product_09
+    sprite: {fileID: 21300000, guid: 35ea502c68ef96f4890131e34855f5c4, type: 3}
+  - id: Base/price_list/product_10
+    sprite: {fileID: 21300000, guid: 4d1897bf1aa7ded40a63fca7efb2c945, type: 3}
+  - id: Base/price_list/product_11
+    sprite: {fileID: 21300000, guid: e570ee97354167c4881baef690792849, type: 3}
+  - id: Base/price_list/product_12
+    sprite: {fileID: 21300000, guid: dc4ef4ca0b1ecb64d9ad0c3f135aaedc, type: 3}
+  - id: Base/price_list/product_13
+    sprite: {fileID: 21300000, guid: 12bd252528484594fab84168f7165aed, type: 3}
+  - id: Base/price_list/product_14
+    sprite: {fileID: 21300000, guid: c78f353109ec4654fa2744b25c07aeae, type: 3}
+  - id: Base/printer/background
+    sprite: {fileID: 21300000, guid: f961f0fd694a1034e990c61d1a7351f9, type: 3}
+  - id: Base/printer/chrome
+    sprite: {fileID: 21300000, guid: 29e1e9f85a3e3774da97201322588c2c, type: 3}
+  - id: Base/printer/close
+    sprite: {fileID: 21300000, guid: 258e51b221f4eec4d94213776f1a3c68, type: 3}
+  - id: Base/printer/close_disabled
+    sprite: {fileID: 21300000, guid: f31b34a5a379960419cdcea6c6298e92, type: 3}
+  - id: Base/printer/close_hover
+    sprite: {fileID: 21300000, guid: c25ae577e4b9cbb46ad4429129d2c11a, type: 3}
+  - id: Base/printer/close_pressed
+    sprite: {fileID: 21300000, guid: 53918084612ce17439756a5de50dc60a, type: 3}
+  - id: Base/printer/form_labels
+    sprite: {fileID: 21300000, guid: 459c690a76b325f488f90226e68e1580, type: 3}
+  - id: Base/printer/label_panel
+    sprite: {fileID: 21300000, guid: dff07dedac3be4d4092ae0735ff1ed65, type: 3}
+  - id: Base/printer/print
+    sprite: {fileID: 21300000, guid: 5801f007d1e51af4cb85762842f1a0ab, type: 3}
+  - id: Base/printer/print_caption
+    sprite: {fileID: 21300000, guid: 92ee3e4486bf7a04892038d91b387b36, type: 3}
+  - id: Base/printer/print_disabled
+    sprite: {fileID: 21300000, guid: 24000bf05aeb3f241b53ed45c1acd93f, type: 3}
+  - id: Base/printer/print_hover
+    sprite: {fileID: 21300000, guid: 8fb9acaef0dfebe4f9ca9b8fe6ae4371, type: 3}
+  - id: Base/printer/print_pressed
+    sprite: {fileID: 21300000, guid: 6c0d643ac54e7994c8ab09d3211afa06, type: 3}
+  - id: Base/printer/sample_weight
+    sprite: {fileID: 21300000, guid: 6c0141e0964a7e44fb7920bdedf04b70, type: 3}
+  - id: Base/printer/select_contents
+    sprite: {fileID: 21300000, guid: d4615ca31d66d694ea275b431257c20d, type: 3}
+  - id: Base/printer/select_contents_disabled
+    sprite: {fileID: 21300000, guid: e85beb93221461649ae1b7e45e4e7b0a, type: 3}
+  - id: Base/printer/select_contents_hover
+    sprite: {fileID: 21300000, guid: 7aac70274b590f44eb69cbe5e9bc2fb6, type: 3}
+  - id: Base/printer/select_contents_pressed
+    sprite: {fileID: 21300000, guid: d1d1234875b636540a1d55278321afc3, type: 3}
+  - id: Base/printer/select_country
+    sprite: {fileID: 21300000, guid: f83f43ba47a8e844fa7fb17bc7c10372, type: 3}
+  - id: Base/printer/select_country_disabled
+    sprite: {fileID: 21300000, guid: a4abf77154abb794aa96e840e97b5025, type: 3}
+  - id: Base/printer/select_country_hover
+    sprite: {fileID: 21300000, guid: c9dd4dbe430982b4b8819d49d02b070b, type: 3}
+  - id: Base/printer/select_country_pressed
+    sprite: {fileID: 21300000, guid: 4f645a3c7db647143bfe9f5ec4abfeb2, type: 3}
+  - id: Base/printer/weight_erase
+    sprite: {fileID: 21300000, guid: defa03ff855af1544808402dffc92562, type: 3}
+  - id: Base/printer/weight_erase_disabled
+    sprite: {fileID: 21300000, guid: 61ae58725af1b4443895d71fa4bd2ff5, type: 3}
+  - id: Base/printer/weight_erase_hover
+    sprite: {fileID: 21300000, guid: 1982b4a2ca8afb049bacf1a548eabb98, type: 3}
+  - id: Base/printer/weight_erase_pressed
+    sprite: {fileID: 21300000, guid: 3107e7d7f202df24c854f32c19b4ff0d, type: 3}
+  - id: Base/printer/weight_field
+    sprite: {fileID: 21300000, guid: 8c5d25e38a7c2ab4e9e4d2f68b98511c, type: 3}
+  - id: Base/printer/weight_key_0
+    sprite: {fileID: 21300000, guid: 701cbeb79f6a0414dbca3bbd1c9f18a2, type: 3}
+  - id: Base/printer/weight_key_0_disabled
+    sprite: {fileID: 21300000, guid: 47cf65be675b7db44b57ed4ab67e5740, type: 3}
+  - id: Base/printer/weight_key_0_hover
+    sprite: {fileID: 21300000, guid: a1c39fc53ab69d5478b7739da15c847b, type: 3}
+  - id: Base/printer/weight_key_0_pressed
+    sprite: {fileID: 21300000, guid: eaa33ac13a75b5f4990712b90410555d, type: 3}
+  - id: Base/printer/weight_key_1
+    sprite: {fileID: 21300000, guid: bf328fda840a61743b9827fad4c84037, type: 3}
+  - id: Base/printer/weight_key_1_disabled
+    sprite: {fileID: 21300000, guid: 2a55b872243687a4a80cb2c42eabcb52, type: 3}
+  - id: Base/printer/weight_key_1_hover
+    sprite: {fileID: 21300000, guid: cbbb51d0c10a02e45bb1058ed4b9cf02, type: 3}
+  - id: Base/printer/weight_key_1_pressed
+    sprite: {fileID: 21300000, guid: e9427f853d1c6734399e77d9c0bd8847, type: 3}
+  - id: Base/printer/weight_key_2
+    sprite: {fileID: 21300000, guid: e4ca475dfe3a31c46befb5a60d676607, type: 3}
+  - id: Base/printer/weight_key_2_disabled
+    sprite: {fileID: 21300000, guid: 98b64e0dbeb922b428fb785013e4d1d0, type: 3}
+  - id: Base/printer/weight_key_2_hover
+    sprite: {fileID: 21300000, guid: 4e5dab46cf9b34d4ab0d1fdfb7ca4f63, type: 3}
+  - id: Base/printer/weight_key_2_pressed
+    sprite: {fileID: 21300000, guid: eddd26ad5f90a964d96e69206d275dcd, type: 3}
+  - id: Base/printer/weight_key_3
+    sprite: {fileID: 21300000, guid: 3ac32c91870920c47a0a1e6a3df3e90b, type: 3}
+  - id: Base/printer/weight_key_3_disabled
+    sprite: {fileID: 21300000, guid: 8e39b5466db9d8e4aaa21957d35e1c5e, type: 3}
+  - id: Base/printer/weight_key_3_hover
+    sprite: {fileID: 21300000, guid: 8ce56d4b01f84db479ac2cd8246533b1, type: 3}
+  - id: Base/printer/weight_key_3_pressed
+    sprite: {fileID: 21300000, guid: f5c9955f8e3ed634288c2d23c83c9119, type: 3}
+  - id: Base/printer/weight_key_4
+    sprite: {fileID: 21300000, guid: dff5720140fa34042b024012cfd1ea73, type: 3}
+  - id: Base/printer/weight_key_4_disabled
+    sprite: {fileID: 21300000, guid: d399e8593d4ef2044a10d100f9905510, type: 3}
+  - id: Base/printer/weight_key_4_hover
+    sprite: {fileID: 21300000, guid: c583ca025cab88746b8c3e8fb25f182e, type: 3}
+  - id: Base/printer/weight_key_4_pressed
+    sprite: {fileID: 21300000, guid: 4c03d617b997fd348bd0a19a7e857d74, type: 3}
+  - id: Base/printer/weight_key_5
+    sprite: {fileID: 21300000, guid: 077dd0a23474b394da504208a6a0b6f4, type: 3}
+  - id: Base/printer/weight_key_5_disabled
+    sprite: {fileID: 21300000, guid: 0e214ffed6257d54687bc374acb822e7, type: 3}
+  - id: Base/printer/weight_key_5_hover
+    sprite: {fileID: 21300000, guid: a0217d87028f59b448c5ddd4da37671b, type: 3}
+  - id: Base/printer/weight_key_5_pressed
+    sprite: {fileID: 21300000, guid: f4ad2976f1d51e14baeb9e372f15812b, type: 3}
+  - id: Base/printer/weight_key_6
+    sprite: {fileID: 21300000, guid: 73ddf185893069445ae18a0e1959c746, type: 3}
+  - id: Base/printer/weight_key_6_disabled
+    sprite: {fileID: 21300000, guid: 83b6ffc540e666c4ba2c0477a16adf61, type: 3}
+  - id: Base/printer/weight_key_6_hover
+    sprite: {fileID: 21300000, guid: 84c482f1143501348a3ca7882723b564, type: 3}
+  - id: Base/printer/weight_key_6_pressed
+    sprite: {fileID: 21300000, guid: 3f3635f3102ae53468af5e857795e62d, type: 3}
+  - id: Base/printer/weight_key_7
+    sprite: {fileID: 21300000, guid: 52d3fc8137bf5494ca35a8a848c136bc, type: 3}
+  - id: Base/printer/weight_key_7_disabled
+    sprite: {fileID: 21300000, guid: 5eaf36540a1fa5f40ad6ca137c2a1fa4, type: 3}
+  - id: Base/printer/weight_key_7_hover
+    sprite: {fileID: 21300000, guid: 5953f1f6d0697664ea072dec632b93fa, type: 3}
+  - id: Base/printer/weight_key_7_pressed
+    sprite: {fileID: 21300000, guid: f0596a19afedc3944b9a8e384e774d62, type: 3}
+  - id: Base/printer/weight_key_8
+    sprite: {fileID: 21300000, guid: b4f8b6369e99926499fdef9afbdbf26a, type: 3}
+  - id: Base/printer/weight_key_8_disabled
+    sprite: {fileID: 21300000, guid: 60682380b281f4046b822479a57d407c, type: 3}
+  - id: Base/printer/weight_key_8_hover
+    sprite: {fileID: 21300000, guid: fd25656e0fce0be4495a27106a1fa2f2, type: 3}
+  - id: Base/printer/weight_key_8_pressed
+    sprite: {fileID: 21300000, guid: 38e42f8f204afb34f8ed06035f91d352, type: 3}
+  - id: Base/printer/weight_key_9
+    sprite: {fileID: 21300000, guid: 04d8b0f85144f574eb1741eeaddb28d9, type: 3}
+  - id: Base/printer/weight_key_9_disabled
+    sprite: {fileID: 21300000, guid: bb8f247ddf4931b4d889f294aa98ce3d, type: 3}
+  - id: Base/printer/weight_key_9_hover
+    sprite: {fileID: 21300000, guid: 89d6b2f92a80c5746861e8829b9d5b07, type: 3}
+  - id: Base/printer/weight_key_9_pressed
+    sprite: {fileID: 21300000, guid: 60fd34f225cca2a40b48627d26e6f4b1, type: 3}
+  - id: Base/printer/weight_label
+    sprite: {fileID: 21300000, guid: cc356be1307e3cb4a9a9e42c984b97cd, type: 3}
+  - id: Base/printer/weight_panel
+    sprite: {fileID: 21300000, guid: 953f86c7d0501864b979927efe71ed19, type: 3}
+  - id: Base/printer_contents/background
+    sprite: {fileID: 21300000, guid: b78309804c2289e42a74d332d324683f, type: 3}
+  - id: Base/printer_contents/batteries_chargers
+    sprite: {fileID: 21300000, guid: 58d2135ae3e1b9d449db0c4889a4c942, type: 3}
+  - id: Base/printer_contents/batteries_chargers_disabled
+    sprite: {fileID: 21300000, guid: 802a1bb2efb58724187baf471ccfeb45, type: 3}
+  - id: Base/printer_contents/batteries_chargers_hover
+    sprite: {fileID: 21300000, guid: 58eb76f3335b05b429397db06b6de2e8, type: 3}
+  - id: Base/printer_contents/batteries_chargers_pressed
+    sprite: {fileID: 21300000, guid: 9ae39614afaef9948b28230d8ab881bb, type: 3}
+  - id: Base/printer_contents/boards_memory
+    sprite: {fileID: 21300000, guid: f0d4485513300514fae1b630efa80d63, type: 3}
+  - id: Base/printer_contents/boards_memory_disabled
+    sprite: {fileID: 21300000, guid: 5e331048d45ee154ca664e0567712f26, type: 3}
+  - id: Base/printer_contents/boards_memory_hover
+    sprite: {fileID: 21300000, guid: f56c2b45e0ca3e048a46fd6ceb65a686, type: 3}
+  - id: Base/printer_contents/boards_memory_pressed
+    sprite: {fileID: 21300000, guid: 232041a92214154448e3b374179be356, type: 3}
+  - id: Base/printer_contents/cancel
+    sprite: {fileID: 21300000, guid: 0521d9239743e1941b58b898dd7c511a, type: 3}
+  - id: Base/printer_contents/cancel_disabled
+    sprite: {fileID: 21300000, guid: 23920ca77257f094aa264486687612ef, type: 3}
+  - id: Base/printer_contents/cancel_hover
+    sprite: {fileID: 21300000, guid: 2c11198942e08bf4cb2f0744a39ba9b1, type: 3}
+  - id: Base/printer_contents/cancel_pressed
+    sprite: {fileID: 21300000, guid: 1d14ea2951ef2124185a197741ac7b3e, type: 3}
+  - id: Base/printer_contents/cases_glass
+    sprite: {fileID: 21300000, guid: 3ddf54a42807a054b91f5db474e4226d, type: 3}
+  - id: Base/printer_contents/cases_glass_disabled
+    sprite: {fileID: 21300000, guid: 2fd2a7f059ce24e4189840fc9ac00fbe, type: 3}
+  - id: Base/printer_contents/cases_glass_hover
+    sprite: {fileID: 21300000, guid: c4ecb92e9fbbd954f86dcd97dcafa76d, type: 3}
+  - id: Base/printer_contents/cases_glass_pressed
+    sprite: {fileID: 21300000, guid: 56ceeb1300a4e9d4fa8b4ef722745df9, type: 3}
+  - id: Base/printer_contents/chrome
+    sprite: {fileID: 21300000, guid: 2e789c01dcdedf5498819c1cdbfaf35f, type: 3}
+  - id: Base/printer_contents/close
+    sprite: {fileID: 21300000, guid: e0c815f17fe109a4ba6f9800d414b944, type: 3}
+  - id: Base/printer_contents/close_disabled
+    sprite: {fileID: 21300000, guid: f65044154c4263247b5980de8fc075db, type: 3}
+  - id: Base/printer_contents/close_hover
+    sprite: {fileID: 21300000, guid: 101e170780c8c0649b1162f250d469fd, type: 3}
+  - id: Base/printer_contents/close_pressed
+    sprite: {fileID: 21300000, guid: f1befc620d9171b4aabba661daa2ce18, type: 3}
+  - id: Base/printer_contents/dialog_backdrop
+    sprite: {fileID: 21300000, guid: c1e6e12b890f55b45a004bf8fb9faccf, type: 3}
+  - id: Base/printer_contents/dialog_frame
+    sprite: {fileID: 21300000, guid: 69ff32bdbcf9bc64083a2d6d93850c01, type: 3}
+  - id: Base/printer_contents/form_labels
+    sprite: {fileID: 21300000, guid: e69a84a12ccc90a4684e788f1edba46b, type: 3}
+  - id: Base/printer_contents/label_panel
+    sprite: {fileID: 21300000, guid: 3b43830e488b68c41b295e6b7abf9b56, type: 3}
+  - id: Base/printer_contents/modules
+    sprite: {fileID: 21300000, guid: 182812058710a92468e02e9bebaec9fa, type: 3}
+  - id: Base/printer_contents/modules_disabled
+    sprite: {fileID: 21300000, guid: 1fb31837c7b434d4f96ba0a67caf3c56, type: 3}
+  - id: Base/printer_contents/modules_hover
+    sprite: {fileID: 21300000, guid: 3a9fcef0bff40f14e854ae8e90406fef, type: 3}
+  - id: Base/printer_contents/modules_pressed
+    sprite: {fileID: 21300000, guid: 7bec304c576c4e04bbf16e72a306a4b3, type: 3}
+  - id: Base/printer_contents/print
+    sprite: {fileID: 21300000, guid: 77db93861836d6f419e85f9fae9a9b36, type: 3}
+  - id: Base/printer_contents/print_caption
+    sprite: {fileID: 21300000, guid: 140fd11df81184f4aae5108201ab47bf, type: 3}
+  - id: Base/printer_contents/print_disabled
+    sprite: {fileID: 21300000, guid: 58ffd3309a8bf9a4088d431408d77524, type: 3}
+  - id: Base/printer_contents/print_hover
+    sprite: {fileID: 21300000, guid: b7464bda7bbb8d846a5a9621b0cf043f, type: 3}
+  - id: Base/printer_contents/print_pressed
+    sprite: {fileID: 21300000, guid: 6013ff168ba13314d874e7a71534851a, type: 3}
+  - id: Base/printer_contents/sample_weight
+    sprite: {fileID: 21300000, guid: 82e254bd2a71d3140b581adefd2cd20c, type: 3}
+  - id: Base/printer_contents/select_contents
+    sprite: {fileID: 21300000, guid: 5d6aad41944b8014fbddf4fe5ba706fc, type: 3}
+  - id: Base/printer_contents/select_contents_disabled
+    sprite: {fileID: 21300000, guid: 45b744c22e76fda44a460ddbec32d27c, type: 3}
+  - id: Base/printer_contents/select_contents_hover
+    sprite: {fileID: 21300000, guid: 091e92ed95269104d8c105e444ab9461, type: 3}
+  - id: Base/printer_contents/select_contents_pressed
+    sprite: {fileID: 21300000, guid: 24111dd61d14beb4580e823a53ae4125, type: 3}
+  - id: Base/printer_contents/select_country
+    sprite: {fileID: 21300000, guid: d8de07ca7357535478be462e01383969, type: 3}
+  - id: Base/printer_contents/select_country_disabled
+    sprite: {fileID: 21300000, guid: 620f9071790121c4fbe67d1e22c4922d, type: 3}
+  - id: Base/printer_contents/select_country_hover
+    sprite: {fileID: 21300000, guid: ca26b032a0d32d24f9ff61bb3c55392c, type: 3}
+  - id: Base/printer_contents/select_country_pressed
+    sprite: {fileID: 21300000, guid: 72f81961c14d7a04787bd4be664f3d43, type: 3}
+  - id: Base/printer_contents/weight_erase
+    sprite: {fileID: 21300000, guid: ba0e6990e2c9a954b90282a0ff5f5cab, type: 3}
+  - id: Base/printer_contents/weight_erase_disabled
+    sprite: {fileID: 21300000, guid: fc35b45b9b9fd8649ad65852ba523165, type: 3}
+  - id: Base/printer_contents/weight_erase_hover
+    sprite: {fileID: 21300000, guid: 951ef57553ebc314a8a060daacdefb7f, type: 3}
+  - id: Base/printer_contents/weight_erase_pressed
+    sprite: {fileID: 21300000, guid: 04ad29876f6ddc649a999fa0f8b8c9ee, type: 3}
+  - id: Base/printer_contents/weight_field
+    sprite: {fileID: 21300000, guid: 4e6b74ed36a5031488319d5019763b2b, type: 3}
+  - id: Base/printer_contents/weight_key_0
+    sprite: {fileID: 21300000, guid: 99add32c0cf1a62478d4e6b1f11c7f8d, type: 3}
+  - id: Base/printer_contents/weight_key_0_disabled
+    sprite: {fileID: 21300000, guid: 0f004e6a5412c7846aaa806ce9a1faad, type: 3}
+  - id: Base/printer_contents/weight_key_0_hover
+    sprite: {fileID: 21300000, guid: ba38a1e650764d548b75795d52ebc441, type: 3}
+  - id: Base/printer_contents/weight_key_0_pressed
+    sprite: {fileID: 21300000, guid: 6db8a62b2e0b0864cae1aef6247c6655, type: 3}
+  - id: Base/printer_contents/weight_key_1
+    sprite: {fileID: 21300000, guid: eb8a3e6f50b9b5f4d86c19634108a332, type: 3}
+  - id: Base/printer_contents/weight_key_1_disabled
+    sprite: {fileID: 21300000, guid: ad41b4be72fcfcd49a7475b58c53370c, type: 3}
+  - id: Base/printer_contents/weight_key_1_hover
+    sprite: {fileID: 21300000, guid: e69db6b14322f0948b49078c4c60c044, type: 3}
+  - id: Base/printer_contents/weight_key_1_pressed
+    sprite: {fileID: 21300000, guid: 54c770ba0775f9d478dd5b3d8b6dcf21, type: 3}
+  - id: Base/printer_contents/weight_key_2
+    sprite: {fileID: 21300000, guid: 8896d117d848ab74aa22ccb60a557a08, type: 3}
+  - id: Base/printer_contents/weight_key_2_disabled
+    sprite: {fileID: 21300000, guid: 1d7de476817c6704e9cf111ba1752fe9, type: 3}
+  - id: Base/printer_contents/weight_key_2_hover
+    sprite: {fileID: 21300000, guid: 985ed10adf3fd84459d9c1eb0292f961, type: 3}
+  - id: Base/printer_contents/weight_key_2_pressed
+    sprite: {fileID: 21300000, guid: e3d012898bbcae5498dece16c1ff0153, type: 3}
+  - id: Base/printer_contents/weight_key_3
+    sprite: {fileID: 21300000, guid: 61fca721924e05f48b64f92d751c5a8e, type: 3}
+  - id: Base/printer_contents/weight_key_3_disabled
+    sprite: {fileID: 21300000, guid: 9d40694cc05d79b4b9a26950b5a5dce3, type: 3}
+  - id: Base/printer_contents/weight_key_3_hover
+    sprite: {fileID: 21300000, guid: e56cb398fa2ce284ebe92d3c7e1c663b, type: 3}
+  - id: Base/printer_contents/weight_key_3_pressed
+    sprite: {fileID: 21300000, guid: 1cee37d120f146d488777b7b0c6220bf, type: 3}
+  - id: Base/printer_contents/weight_key_4
+    sprite: {fileID: 21300000, guid: 64b6e20317f87b3488f5ef6303e78e72, type: 3}
+  - id: Base/printer_contents/weight_key_4_disabled
+    sprite: {fileID: 21300000, guid: dc897a84b69f4c9438dfb582cd4d3b04, type: 3}
+  - id: Base/printer_contents/weight_key_4_hover
+    sprite: {fileID: 21300000, guid: f0fecfec2e2cd8c46a6ff1a86c8656d4, type: 3}
+  - id: Base/printer_contents/weight_key_4_pressed
+    sprite: {fileID: 21300000, guid: 697c8fca294e09247825dfe7c21c34bc, type: 3}
+  - id: Base/printer_contents/weight_key_5
+    sprite: {fileID: 21300000, guid: 2d2f454d875d47d46999a2d8a8d25435, type: 3}
+  - id: Base/printer_contents/weight_key_5_disabled
+    sprite: {fileID: 21300000, guid: 5b0bad22e80effb4e9fbf8796999a27a, type: 3}
+  - id: Base/printer_contents/weight_key_5_hover
+    sprite: {fileID: 21300000, guid: 0abc400260ae17142a80b5bc36f0be70, type: 3}
+  - id: Base/printer_contents/weight_key_5_pressed
+    sprite: {fileID: 21300000, guid: 1bfea74f0d5ac6c4681adbd5bb049be7, type: 3}
+  - id: Base/printer_contents/weight_key_6
+    sprite: {fileID: 21300000, guid: fb96a2845f0d4cf4e8c7a3a9e27427f1, type: 3}
+  - id: Base/printer_contents/weight_key_6_disabled
+    sprite: {fileID: 21300000, guid: 67185073bc6008e4b99fcb260c3f89d4, type: 3}
+  - id: Base/printer_contents/weight_key_6_hover
+    sprite: {fileID: 21300000, guid: 1f61273fd89bdee419096e32effaeeab, type: 3}
+  - id: Base/printer_contents/weight_key_6_pressed
+    sprite: {fileID: 21300000, guid: 7a9140d26cfa94f4a8cc062bcc52f227, type: 3}
+  - id: Base/printer_contents/weight_key_7
+    sprite: {fileID: 21300000, guid: d2989118e6af5ed40a70252e2514c8e7, type: 3}
+  - id: Base/printer_contents/weight_key_7_disabled
+    sprite: {fileID: 21300000, guid: 9694f4b07c27ad14ca1860f194e471fd, type: 3}
+  - id: Base/printer_contents/weight_key_7_hover
+    sprite: {fileID: 21300000, guid: 7a638c4cb1c710a4e82bef1b00a10e4b, type: 3}
+  - id: Base/printer_contents/weight_key_7_pressed
+    sprite: {fileID: 21300000, guid: 9b7822dda385c24429c1dad22b9201bf, type: 3}
+  - id: Base/printer_contents/weight_key_8
+    sprite: {fileID: 21300000, guid: a562b98b097fb1e4696c23fba3ea7d02, type: 3}
+  - id: Base/printer_contents/weight_key_8_disabled
+    sprite: {fileID: 21300000, guid: 8472d878c4799264da68469ec8407e8c, type: 3}
+  - id: Base/printer_contents/weight_key_8_hover
+    sprite: {fileID: 21300000, guid: da3048389f7584b4581cdfca18afcffa, type: 3}
+  - id: Base/printer_contents/weight_key_8_pressed
+    sprite: {fileID: 21300000, guid: 1a2eda24641e7ae4a8e5e290c3e6a10c, type: 3}
+  - id: Base/printer_contents/weight_key_9
+    sprite: {fileID: 21300000, guid: 4003a614ba37bc249a91688766a16cf7, type: 3}
+  - id: Base/printer_contents/weight_key_9_disabled
+    sprite: {fileID: 21300000, guid: 2565c55ffdc2bad41a4a68c7854bfc9e, type: 3}
+  - id: Base/printer_contents/weight_key_9_hover
+    sprite: {fileID: 21300000, guid: d49b2215ec390594881bbd3a0c9cb126, type: 3}
+  - id: Base/printer_contents/weight_key_9_pressed
+    sprite: {fileID: 21300000, guid: 8a3dc7f60f32982409684f2281cfb519, type: 3}
+  - id: Base/printer_contents/weight_label
+    sprite: {fileID: 21300000, guid: b4cf68dad93689d42af8b87a3c262f7f, type: 3}
+  - id: Base/printer_contents/weight_panel
+    sprite: {fileID: 21300000, guid: 1781e4c2d82284e4f99bce3248f527bc, type: 3}
+  - id: Base/printer_country/background
+    sprite: {fileID: 21300000, guid: 4ab16d04d88e2174f92ee4f75edef0d2, type: 3}
+  - id: Base/printer_country/cancel
+    sprite: {fileID: 21300000, guid: f063b0f5660fc1d43b1782631d69df1b, type: 3}
+  - id: Base/printer_country/cancel_disabled
+    sprite: {fileID: 21300000, guid: 7230cec3864c1ac449580d479211c64f, type: 3}
+  - id: Base/printer_country/cancel_hover
+    sprite: {fileID: 21300000, guid: 54695d2f600bddb46ba47af3b6ee6dc0, type: 3}
+  - id: Base/printer_country/cancel_pressed
+    sprite: {fileID: 21300000, guid: 4a1a1c1c0ef0cbe45bb8c082db6d3082, type: 3}
+  - id: Base/printer_country/chrome
+    sprite: {fileID: 21300000, guid: 2574cd7f07df1ce4184dabf516592ad1, type: 3}
+  - id: Base/printer_country/close
+    sprite: {fileID: 21300000, guid: 7fb11f1eb0527474e8f1c8ba760ddeed, type: 3}
+  - id: Base/printer_country/close_disabled
+    sprite: {fileID: 21300000, guid: c837377da222ddc4bb1d3ca33ee2f5d1, type: 3}
+  - id: Base/printer_country/close_hover
+    sprite: {fileID: 21300000, guid: d392cc58b30150a4cadf288f7c641b5f, type: 3}
+  - id: Base/printer_country/close_pressed
+    sprite: {fileID: 21300000, guid: f690d8f1cf9dc8949b367587c2ef6b41, type: 3}
+  - id: Base/printer_country/dialog_backdrop
+    sprite: {fileID: 21300000, guid: 4127391f4cd41ca40ae4b36f0aeff864, type: 3}
+  - id: Base/printer_country/dialog_frame
+    sprite: {fileID: 21300000, guid: 8823dfa07974f63469a1891e1518febf, type: 3}
+  - id: Base/printer_country/form_labels
+    sprite: {fileID: 21300000, guid: 980562b63c7b3264b9e9739461157791, type: 3}
+  - id: Base/printer_country/label_panel
+    sprite: {fileID: 21300000, guid: e0451ae2234ea21459e8b704fc6648ac, type: 3}
+  - id: Base/printer_country/nordvik
+    sprite: {fileID: 21300000, guid: f0e07bc0560b4d648b5892ac944e7ac6, type: 3}
+  - id: Base/printer_country/nordvik_disabled
+    sprite: {fileID: 21300000, guid: 604898fe91850b740a429ce270b1ce74, type: 3}
+  - id: Base/printer_country/nordvik_hover
+    sprite: {fileID: 21300000, guid: 3ce7bf51fe78f1949916811134b80e1c, type: 3}
+  - id: Base/printer_country/nordvik_pressed
+    sprite: {fileID: 21300000, guid: 165d092f36860d4408e2e82920294ab1, type: 3}
+  - id: Base/printer_country/print
+    sprite: {fileID: 21300000, guid: 9be1e32b7329501428d361c13ee734eb, type: 3}
+  - id: Base/printer_country/print_caption
+    sprite: {fileID: 21300000, guid: 4e5b798596e086d4488148bf45437ab8, type: 3}
+  - id: Base/printer_country/print_disabled
+    sprite: {fileID: 21300000, guid: e4b7ea95e84f0ae42b384a884a46fe5f, type: 3}
+  - id: Base/printer_country/print_hover
+    sprite: {fileID: 21300000, guid: 272993b3a4ad21041a5af3255bf75acc, type: 3}
+  - id: Base/printer_country/print_pressed
+    sprite: {fileID: 21300000, guid: e98a06936271cbd489f5dd792048f83a, type: 3}
+  - id: Base/printer_country/sample_weight
+    sprite: {fileID: 21300000, guid: cf59da816d164464abe994e754ca4927, type: 3}
+  - id: Base/printer_country/select_contents
+    sprite: {fileID: 21300000, guid: c128e78d3a139564d9553631ae983d26, type: 3}
+  - id: Base/printer_country/select_contents_disabled
+    sprite: {fileID: 21300000, guid: 583220f78d2092e40aeee196740aa1e3, type: 3}
+  - id: Base/printer_country/select_contents_hover
+    sprite: {fileID: 21300000, guid: 3b156431a32fa6446b85905535b72c58, type: 3}
+  - id: Base/printer_country/select_contents_pressed
+    sprite: {fileID: 21300000, guid: ab9c8776c71ba654ab5e305d0b351f3f, type: 3}
+  - id: Base/printer_country/select_country
+    sprite: {fileID: 21300000, guid: ea25a93920fa827419806b0e1667f746, type: 3}
+  - id: Base/printer_country/select_country_disabled
+    sprite: {fileID: 21300000, guid: 1fc4e1af1a66d044fbe0e20d0fbf7edb, type: 3}
+  - id: Base/printer_country/select_country_hover
+    sprite: {fileID: 21300000, guid: ec1e66120d68b044e96d5578764d89a0, type: 3}
+  - id: Base/printer_country/select_country_pressed
+    sprite: {fileID: 21300000, guid: fdaa0be6cfc843647a924ff68cd55717, type: 3}
+  - id: Base/printer_country/solveira
+    sprite: {fileID: 21300000, guid: ab7e76dc21a05ce48b177827eb2438a6, type: 3}
+  - id: Base/printer_country/solveira_disabled
+    sprite: {fileID: 21300000, guid: b5f3a0b7d41f5c342bceb4b14dfd0d31, type: 3}
+  - id: Base/printer_country/solveira_hover
+    sprite: {fileID: 21300000, guid: 29c954c9a7525d149bff444f6609b7a4, type: 3}
+  - id: Base/printer_country/solveira_pressed
+    sprite: {fileID: 21300000, guid: 80f8eb032dd158f49ad46c4117e3aa69, type: 3}
+  - id: Base/printer_country/tamiran
+    sprite: {fileID: 21300000, guid: b92186d23726e0b4baf89ada4ee1beb0, type: 3}
+  - id: Base/printer_country/tamiran_disabled
+    sprite: {fileID: 21300000, guid: d8302acfdb1b888469a0d2d28c01c0f3, type: 3}
+  - id: Base/printer_country/tamiran_hover
+    sprite: {fileID: 21300000, guid: 8adfdaff64caaf24da3cbf3708a1e583, type: 3}
+  - id: Base/printer_country/tamiran_pressed
+    sprite: {fileID: 21300000, guid: df7ab443176a26648a9286c9bc544c64, type: 3}
+  - id: Base/printer_country/weight_erase
+    sprite: {fileID: 21300000, guid: d26024af250980742892b8437248b20d, type: 3}
+  - id: Base/printer_country/weight_erase_disabled
+    sprite: {fileID: 21300000, guid: c292d7c6f27ea8e4fb0ed29d113d5f11, type: 3}
+  - id: Base/printer_country/weight_erase_hover
+    sprite: {fileID: 21300000, guid: 9d240b77ad0f03d42930153e18396921, type: 3}
+  - id: Base/printer_country/weight_erase_pressed
+    sprite: {fileID: 21300000, guid: 82cc30cce57c1874787b8753fc46ee49, type: 3}
+  - id: Base/printer_country/weight_field
+    sprite: {fileID: 21300000, guid: 1e904201083b469428afc14d2bf82ca4, type: 3}
+  - id: Base/printer_country/weight_key_0
+    sprite: {fileID: 21300000, guid: d3cccab2dcc4fb94ebb0ecd4c7c62d1c, type: 3}
+  - id: Base/printer_country/weight_key_0_disabled
+    sprite: {fileID: 21300000, guid: c42cdc870b7f422459a5c17bf8212839, type: 3}
+  - id: Base/printer_country/weight_key_0_hover
+    sprite: {fileID: 21300000, guid: 7df0c3c1f8903d94da690423fa33351b, type: 3}
+  - id: Base/printer_country/weight_key_0_pressed
+    sprite: {fileID: 21300000, guid: 608e08caf6ec1a44ca24a8bb433d6f1c, type: 3}
+  - id: Base/printer_country/weight_key_1
+    sprite: {fileID: 21300000, guid: 01c00ab149fde3f41b51d595fb5820ef, type: 3}
+  - id: Base/printer_country/weight_key_1_disabled
+    sprite: {fileID: 21300000, guid: aef1df136fa40d94195fa1f2293520ea, type: 3}
+  - id: Base/printer_country/weight_key_1_hover
+    sprite: {fileID: 21300000, guid: 7e09323c756128c44b4de950f600041f, type: 3}
+  - id: Base/printer_country/weight_key_1_pressed
+    sprite: {fileID: 21300000, guid: f3eff18dd556f3142a4181f4ccde62e1, type: 3}
+  - id: Base/printer_country/weight_key_2
+    sprite: {fileID: 21300000, guid: 3776588faff360248bd69fdab0d90996, type: 3}
+  - id: Base/printer_country/weight_key_2_disabled
+    sprite: {fileID: 21300000, guid: 5cf01ac979b761341801cd6c08d0069e, type: 3}
+  - id: Base/printer_country/weight_key_2_hover
+    sprite: {fileID: 21300000, guid: 8237e8a86459ac04fbe90fec2c5212f4, type: 3}
+  - id: Base/printer_country/weight_key_2_pressed
+    sprite: {fileID: 21300000, guid: 4ac0c4c3b6092e741bc34f7054402615, type: 3}
+  - id: Base/printer_country/weight_key_3
+    sprite: {fileID: 21300000, guid: 96ccdc70c853a9f4e81ad1fb104ebadb, type: 3}
+  - id: Base/printer_country/weight_key_3_disabled
+    sprite: {fileID: 21300000, guid: 17242665d7e189c4cbc08642f10ba9db, type: 3}
+  - id: Base/printer_country/weight_key_3_hover
+    sprite: {fileID: 21300000, guid: 283a00a422276fd419d85c7983797dde, type: 3}
+  - id: Base/printer_country/weight_key_3_pressed
+    sprite: {fileID: 21300000, guid: cef9ef60c804e7147aef9cbc1415b1bb, type: 3}
+  - id: Base/printer_country/weight_key_4
+    sprite: {fileID: 21300000, guid: d469699e19b667c42aa4e87852e95f8d, type: 3}
+  - id: Base/printer_country/weight_key_4_disabled
+    sprite: {fileID: 21300000, guid: 0de66a9002618c74cb0738b9b07c7d31, type: 3}
+  - id: Base/printer_country/weight_key_4_hover
+    sprite: {fileID: 21300000, guid: 5cba35971105e1b44b9a7f0510eff5f9, type: 3}
+  - id: Base/printer_country/weight_key_4_pressed
+    sprite: {fileID: 21300000, guid: 45762bc69e2af394fa604ea732eca839, type: 3}
+  - id: Base/printer_country/weight_key_5
+    sprite: {fileID: 21300000, guid: 5edbc4cb15090e14f8d973a6fa17d5c3, type: 3}
+  - id: Base/printer_country/weight_key_5_disabled
+    sprite: {fileID: 21300000, guid: c84328c1ac722914085983027d1a8a3c, type: 3}
+  - id: Base/printer_country/weight_key_5_hover
+    sprite: {fileID: 21300000, guid: 98f1ef97bc590e747880336a6e7ea002, type: 3}
+  - id: Base/printer_country/weight_key_5_pressed
+    sprite: {fileID: 21300000, guid: ff185044a30a3124180099552282e15f, type: 3}
+  - id: Base/printer_country/weight_key_6
+    sprite: {fileID: 21300000, guid: 70d9b40899aefcf42862123967c68f43, type: 3}
+  - id: Base/printer_country/weight_key_6_disabled
+    sprite: {fileID: 21300000, guid: 7249154ec8ea6d14fba332f64a250c39, type: 3}
+  - id: Base/printer_country/weight_key_6_hover
+    sprite: {fileID: 21300000, guid: 969a27ce444db9c49832f71ace13237f, type: 3}
+  - id: Base/printer_country/weight_key_6_pressed
+    sprite: {fileID: 21300000, guid: 894dd3b69452d634893f306ceb3171af, type: 3}
+  - id: Base/printer_country/weight_key_7
+    sprite: {fileID: 21300000, guid: eb6619e69bfbdac479ba61d139e47f29, type: 3}
+  - id: Base/printer_country/weight_key_7_disabled
+    sprite: {fileID: 21300000, guid: 05fb2f8b4f6ce7943aceaa8f80e6d02d, type: 3}
+  - id: Base/printer_country/weight_key_7_hover
+    sprite: {fileID: 21300000, guid: ff601b09dc3e67841a21d17cdd9a5a9b, type: 3}
+  - id: Base/printer_country/weight_key_7_pressed
+    sprite: {fileID: 21300000, guid: bce77eaf4546a1d47a1049ef91cfe4de, type: 3}
+  - id: Base/printer_country/weight_key_8
+    sprite: {fileID: 21300000, guid: 0efa77d7a460e0e4a947b9852f648e7e, type: 3}
+  - id: Base/printer_country/weight_key_8_disabled
+    sprite: {fileID: 21300000, guid: 5fc5a5c90827f0343a1ac715d5d31636, type: 3}
+  - id: Base/printer_country/weight_key_8_hover
+    sprite: {fileID: 21300000, guid: 6bcfdcc09d409674f82210d48c4153fd, type: 3}
+  - id: Base/printer_country/weight_key_8_pressed
+    sprite: {fileID: 21300000, guid: e067290dc8f794b4f9720cdb45198a2b, type: 3}
+  - id: Base/printer_country/weight_key_9
+    sprite: {fileID: 21300000, guid: 7d5ee033082829448b53782920b11a2b, type: 3}
+  - id: Base/printer_country/weight_key_9_disabled
+    sprite: {fileID: 21300000, guid: c07cbcf801f9c9f4f97e8b59b731eefc, type: 3}
+  - id: Base/printer_country/weight_key_9_hover
+    sprite: {fileID: 21300000, guid: 64dcd08d67ad69d46ae7222d4893d6bf, type: 3}
+  - id: Base/printer_country/weight_key_9_pressed
+    sprite: {fileID: 21300000, guid: 1e70457b085a92a4e9f6537d8cc56abb, type: 3}
+  - id: Base/printer_country/weight_label
+    sprite: {fileID: 21300000, guid: d3a39a32a3248344bb2881d43f1fe25e, type: 3}
+  - id: Base/printer_country/weight_panel
+    sprite: {fileID: 21300000, guid: 246b1c553bdd1114aa58f59fae8eac80, type: 3}
+  - id: Start Menu/preview/start_menu
+    sprite: {fileID: 21300000, guid: 1c6f4f6fea1b2be42ae5e9b2cebfd7c2, type: 3}
+  - id: Start Menu/start_menu/background
+    sprite: {fileID: 21300000, guid: cfc5479e0e76b5c43b5af51c4828697c, type: 3}
+  - id: Start Menu/start_menu/shop
+    sprite: {fileID: 21300000, guid: c30c674c4da645d44956a4da1e753ccd, type: 3}
+  - id: Start Menu/start_menu/shop_disabled
+    sprite: {fileID: 21300000, guid: 52c124691f82bf946b261bc3f09f84e7, type: 3}
+  - id: Start Menu/start_menu/shop_hover
+    sprite: {fileID: 21300000, guid: ff333faa4a05197439417e842a506072, type: 3}
+  - id: Start Menu/start_menu/shop_pressed
+    sprite: {fileID: 21300000, guid: 9e132e0f70af677469b93965f5e41050, type: 3}
+  - id: Start Menu/start_menu/start_button
+    sprite: {fileID: 21300000, guid: 7c97ff3010537ba4ba711a88a762e35b, type: 3}
+  - id: Start Menu/start_menu/start_shift
+    sprite: {fileID: 21300000, guid: 41dc504bd9a371546a3f56e12f20185f, type: 3}
+  - id: Start Menu/start_menu/start_shift_disabled
+    sprite: {fileID: 21300000, guid: a568d421e80ecf54e9ebcd75a76d6185, type: 3}
+  - id: Start Menu/start_menu/start_shift_hover
+    sprite: {fileID: 21300000, guid: db9350c97dc7ca34bb9b17b772451874, type: 3}
+  - id: Start Menu/start_menu/start_shift_pressed
+    sprite: {fileID: 21300000, guid: 5569a078b1445b54c90a0201cea24c6c, type: 3}
+  - id: Start Menu/start_menu/take_day_off
+    sprite: {fileID: 21300000, guid: 89077691cdd8511448e5cff985eb39a4, type: 3}
+  - id: Start Menu/start_menu/take_day_off_disabled
+    sprite: {fileID: 21300000, guid: 683419d62a8f2be41a20b834cdf80c00, type: 3}
+  - id: Start Menu/start_menu/take_day_off_hover
+    sprite: {fileID: 21300000, guid: 02fb0a3029f657b478cf1810c77af991, type: 3}
+  - id: Start Menu/start_menu/take_day_off_pressed
+    sprite: {fileID: 21300000, guid: f901b9c4f7e9e054ab04e0210ef90ddd, type: 3}
+  - id: Start Menu/start_menu/taskbar
+    sprite: {fileID: 21300000, guid: cea1b29dd7faadd40a3d67b3661d5915, type: 3}
+  - id: Start Menu/start_menu/wallpaper_logo
+    sprite: {fileID: 21300000, guid: c2d2ab298db13fc4680789ee1c083274, type: 3}
+  - id: Start Menu/start_menu/wallpaper_shadow
+    sprite: {fileID: 21300000, guid: 5a2abd18c823284429590f91789f88e1, type: 3}
+  - id: Start Menu/start_menu/window
+    sprite: {fileID: 21300000, guid: 14288a041576f394aa8b07f1d9194e24, type: 3}
+  - id: Start Menu/start_menu/window_shadow
+    sprite: {fileID: 21300000, guid: abe31668198c6cc4b800efada1d32522, type: 3}

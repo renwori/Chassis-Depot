@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 764c293897d14664f87c444703cfe7f2, type: 3}
+  m_Name: StampSpriteLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::PostOffice.Game.StampSpriteLibrary
+  countryNordvik: {fileID: 21300000, guid: 83ce32c341215af4dac0885350baed40, type: 3}
+  countrySolveira: {fileID: 21300000, guid: 33a21fd44d81ccf4abc4628d810b3004, type: 3}
+  countryTamiran: {fileID: 21300000, guid: 3fc29c318f2a8df439ad05af022d1079, type: 3}
+  weight:
+  - {fileID: 21300000, guid: 9ddef71f8498875418e98f609a782cd6, type: 3}
+  - {fileID: 21300000, guid: cb09dcebc33a1974496a6102cb0b662a, type: 3}
+  - {fileID: 21300000, guid: 1f8c2e800353dcf45a00f22d123986e1, type: 3}
+  - {fileID: 21300000, guid: 8bb8800bf745d0d478d38c1bc9a25f6f, type: 3}
+  - {fileID: 21300000, guid: 4b1d2663e8cfc3749adfdae77d0142dc, type: 3}
+  general: {fileID: 21300000, guid: 47e62fb3815769648bfcad7cf46408ed, type: 3}
+  yaFon: {fileID: 21300000, guid: 87feea43945a27240a01698e397c084c, type: 3}
+  samsun: {fileID: 21300000, guid: e15af9c610f52ad48b8bc852e79e4b96, type: 3}
+  pihl: {fileID: 21300000, guid: 89fc728c8ee06dd409813a9f432fa94d, type: 3}
+  nafin: {fileID: 21300000, guid: 1e5ef22b0b461cf409eba2bfe2e8c98b, type: 3}

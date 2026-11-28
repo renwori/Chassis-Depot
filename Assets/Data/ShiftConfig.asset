@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52b7dbed435c1cf40a98b786f6075c75, type: 3}
+  m_Name: ShiftConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PostOffice.Game.ShiftConfig
+  days: 3
+  parcelsPerDay: 5
+  prestampedPerDay: 2
+  basePrice: 150
+  pricePerKg: 100
+  orderSeconds: 90
+  requestWeightTolerance: 0.35
+  stampWeightTolerance: 0.15
+  maxParcelWeight: 5
+  finesForDebts: 5
+  customerScale: 0.88
+  autoStart: 1

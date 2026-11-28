@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9072c0e6d5583c249a0e10fb68c00c31, type: 3}
+  m_Name: Day2Letters
+  m_EditorClassIdentifier: Assembly-CSharp::PostOffice.Game.LetterDefinition
+  pages:
+  - title: "\u041C\u0430\u0440\u043A\u0438\u0440\u043E\u0432\u043A\u0430 \u0434\u0435\u0442\u0430\u043B\u0435\u0439"
+    from: "\u041E\u0442\u0434\u0435\u043B \u043A\u0430\u0434\u0440\u043E\u0432 Chassis Depot"
+    body: "\u0414\u043B\u044F \u043F\u0440\u0438\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u044F \u0434\u0430\u043D\u043D\u043E\u0439 \u043C\u0430\u0440\u043A\u0438\u0440\u043E\u0432\u043A\u0438 \u043D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E \u0432\u0441\u043A\u0440\u044B\u0442\u044C \u043A\u043E\u0440\u043E\u0431\u043A\u0443, \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0438\u0442\u044C \u043D\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435, \u0441\u0440\u0430\u0432\u043D\u0438\u0442\u044C \u0441 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0435\u0439 \u043D\u0438\u0436\u0435 \u0438 \u043F\u0440\u0438\u043A\u043B\u0435\u0438\u0442\u044C \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0443\u044E \u043D\u0430\u043A\u043B\u0435\u0439\u043A\u0443. \u0414\u0435\u0442\u0430\u043B\u0438, \u043F\u0440\u0438\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u043D\u044B\u0435 \u043A \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0435\u043D\u043D\u043E\u043C\u0443 \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u0443, \u0441\u0447\u0438\u0442\u0430\u044E\u0442\u0441\u044F \u043F\u0440\u0438\u043E\u0440\u0438\u0442\u0435\u0442\u043D\u044B\u043C\u0438."
+    paperTexture: {fileID: 0}
+    table:
+      title: "\u0414\u0435\u0442\u0430\u043B\u0438"
+      columns:
+      - "\u0422\u0438\u043F"
+      - "\u041E\u0431\u0449\u0438\u0435"
+      - "\u0439\u0430\u0424\u043E\u043D"
+      - "\u0421\u0430\u043C\u0441\u0443\u043D\u044C"
+      - "\u041F\u0438\u0445\u0435\u043B\u044C"
+      - "\u041D\u0430\u0444\u0438\u043D"
+      rows:
+      - label: "\u041A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\u0443\u044E\u0449\u0438\u0435"
+        cells:
+        - text: "\u0431\u043B\u043E\u043A \u043F\u0438\u0442\u0430\u043D\u0438\u044F, \u044D\u043A\u0440\u0430\u043D, \u0430\u043A\u043A\u0443\u043C\u0443\u043B\u044F\u0442\u043E\u0440, \u043A\u0430\u043C\u0435\u0440\u044B"
+          image: {fileID: 0}
+        - text: "\u041020, \u041B\u0438\u0446\u043E\u0410\u0439\u0434\u0438"
+          image: {fileID: 0}
+        - text: "Snap 8 elite, \u0421\u0430\u043C-\u043F\u044D\u043D"
+          image: {fileID: 0}
+        - text: "X6, \u0425\u0430\u0439\u043B\u0430\u0439\u0442"
+          image: {fileID: 0}
+        - text: "\u041A\u043E\u0440\u043E\u0431\u043A\u0430 \u0441 \u0434\u0435\u043A\u043E\u0440\u0430\u0442\u0438\u0432\u043D\u044B\u043C\u0438 \u044D\u043B\u0435\u043C\u0435\u043D\u0442\u0430\u043C\u0438, \u041D\u0430\u0444\u0438\u043D \u0413\u043B\u0438\u0444"
+          image: {fileID: 0}
+      - label: "\u041D\u0430\u043A\u043B\u0435\u0439\u043A\u0430"
+        cells:
+        - text: 
+          image: {fileID: 21300000, guid: 47e62fb3815769648bfcad7cf46408ed, type: 3}
+        - text: 
+          image: {fileID: 21300000, guid: 87feea43945a27240a01698e397c084c, type: 3}
+        - text: 
+          image: {fileID: 21300000, guid: e15af9c610f52ad48b8bc852e79e4b96, type: 3}
+        - text: 
+          image: {fileID: 21300000, guid: 89fc728c8ee06dd409813a9f432fa94d, type: 3}
+        - text: 
+          image: {fileID: 21300000, guid: 1e5ef22b0b461cf409eba2bfe2e8c98b, type: 3}
+    tag: details
